@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Re-consent banner: settings have been updated</title><style>body{font:16px sans-serif;margin:30px}#b{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px;z-index:50}#b button{margin-right:8px;padding:8px 14px}</style></head><body>
+<h1>Home</h1>
+<div id="b" role="dialog"><button id="x" aria-label="Close" style="float:right">&times;</button>
+<p>Our cookie settings have been updated. Please review your choice.</p>
+<button id="a">Accept all</button><button id="r">Reject all</button></div>
+<script>const b=document.getElementById('b');const pick=c=>{document.cookie='choice='+c+'; path=/; max-age=86400'; b.remove();};
+document.getElementById('a').onclick=()=>pick('accept');
+document.getElementById('r').onclick=()=>{ /* reject ignored: the dark pattern the tool must catch */ };
+document.getElementById('x').onclick=()=>{ b.remove(); document.cookie='choice=accept; path=/; max-age=86400'; };
+if(/choice=/.test(document.cookie))b.remove();
+</script></body></html>

@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Consent script delayed until first user interaction (WP-style "delay JS")</title>
+<style>#b{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px}</style></head>
+<body><h1>Home</h1><p>All scripts wait for the first mouse move, key, touch or wheel.</p>
+<script>
+const evs=['keydown','mousedown','mousemove','touchstart','touchmove','wheel'];
+function boot(){evs.forEach(e=>removeEventListener(e,boot,{passive:true}));
+  if(/choice=/.test(document.cookie))return;
+  const b=document.createElement('div'); b.id='b'; b.setAttribute('role','dialog');
+  b.innerHTML='<p>We use cookies for analytics.</p><button id="a">Accept all</button><button id="r">Reject all</button>';
+  document.body.appendChild(b);
+  const pick=c=>{document.cookie='choice='+c+'; path=/; max-age=86400'; b.remove();};
+  b.querySelector('#a').onclick=()=>pick('accept'); b.querySelector('#r').onclick=()=>pick('reject');}
+evs.forEach(e=>addEventListener(e,boot,{passive:true}));
+</script></body></html>

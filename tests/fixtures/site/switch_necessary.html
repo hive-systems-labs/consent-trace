@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Category switches are buttons, no reject</title><style>body{font:16px sans-serif;margin:30px}#b{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px;z-index:50}#b button{margin-right:8px;padding:8px 14px}.sw[aria-checked=true]{background:#4a4}</style></head><body>
+<h1>Home</h1>
+<div id="b" role="dialog"><p>We use cookies to measure visits and show adverts. Choose which ones you allow.</p>
+<div class="cats"><button class="sw" role="switch" aria-checked="true" id="s1">Strictly necessary</button><button class="sw" role="switch" aria-checked="false" id="s2">Analytics</button><button class="sw" role="switch" aria-checked="false" id="s3">Advertising</button></div>
+<button id="a">Accept all</button><button id="save">Save choices</button></div>
+<script>const b=document.getElementById('b');
+for(const s of document.querySelectorAll('.sw'))s.onclick=()=>{window.toggles=(window.toggles||0)+1;s.setAttribute('aria-checked',s.getAttribute('aria-checked')==='true'?'false':'true');document.title='toggles '+window.toggles;};
+const pick=c=>{document.cookie='choice='+c+'; path=/; max-age=86400'; b.remove();};
+document.getElementById('a').onclick=()=>pick('accept');
+document.getElementById('save').onclick=()=>pick('custom:'+[...document.querySelectorAll('.sw')].map(s=>s.id+'='+s.getAttribute('aria-checked')).join(','));
+if(/choice=/.test(document.cookie))b.remove();
+</script></body></html>

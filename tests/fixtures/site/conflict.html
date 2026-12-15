@@ -1,0 +1,13 @@
+<!doctype html><html><head><title>Conflict</title>
+<script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js"></script></head><body>
+<h1>Site</h1>
+<div id="CybotCookiebotDialog" style="position:fixed;bottom:0;left:0;right:0;background:#fff;padding:20px;border:1px solid">
+ <p>This website uses cookies.</p>
+ <button id="CybotCookiebotDialogBodyButtonDecline">Deny</button>
+ <button id="CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll">Allow all</button>
+</div>
+<script>
+if (document.cookie.includes('CookieConsent')) document.getElementById('CybotCookiebotDialog').remove();
+for (const b of document.querySelectorAll('#CybotCookiebotDialog button')) b.addEventListener('click', () => {
+  document.cookie = 'CookieConsent=' + b.id.slice(-5) + '; path=/'; document.getElementById('CybotCookiebotDialog').remove(); });
+</script></body></html>

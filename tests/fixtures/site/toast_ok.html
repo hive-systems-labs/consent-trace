@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Confirmation toast with OK after choosing</title>
+<style>#b{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px}</style></head>
+<body><h1>Home</h1>
+<div id="b" role="dialog"><p id="t">We use cookies for analytics.</p><span id="btns"><button id="a">Accept all</button><button id="r">Reject all</button></span></div>
+<script>
+const b=document.getElementById('b');
+const pick=c=>{document.cookie='choice='+c+'; path=/; max-age=86400';
+  document.getElementById('t').textContent='Thanks, your cookie preferences have been saved.';
+  document.getElementById('btns').innerHTML='<button id="ok">OK</button>';
+  document.getElementById('ok').onclick=()=>b.remove();};
+document.getElementById('a').onclick=()=>pick('accept'); document.getElementById('r').onclick=()=>pick('reject');
+if(/choice=/.test(document.cookie))b.remove();
+</script></body></html>

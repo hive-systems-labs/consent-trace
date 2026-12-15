@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Div buttons with click handlers</title>
+<style>#b{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px}.btn{display:inline-block;background:#08f;padding:10px 16px;margin-right:8px;cursor:pointer}</style></head>
+<body><h1>Home</h1>
+<div id="b"><p>We use cookies for analytics.</p><div class="btn" id="a">Accept all</div><div class="btn" id="r">Reject all</div></div>
+<script>
+const b=document.getElementById('b');
+const pick=c=>{document.cookie='choice='+c+'; path=/; max-age=86400'; b.remove();};
+document.getElementById('a').onclick=()=>pick('accept'); document.getElementById('r').onclick=()=>pick('reject');
+if(/choice=/.test(document.cookie))b.remove();
+</script></body></html>

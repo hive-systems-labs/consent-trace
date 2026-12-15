@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Complianz markup: hidden optout copy first, visible optin second</title>
+<style>.cmplz-cookiebanner{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px}.cmplz-hidden{display:none}</style></head>
+<body><h1>Home</h1>
+<div class="cmplz-cookiebanner banner-a optout cmplz-hidden"><p>We use cookies.</p><button class="cmplz-btn cmplz-accept">Accept</button><button class="cmplz-btn cmplz-deny">Opt out</button></div>
+<div class="cmplz-cookiebanner banner-b optin"><p>To provide the best experiences, we use technologies like cookies.</p>
+<button class="cmplz-btn cmplz-accept">Accept</button><button class="cmplz-btn cmplz-deny">Functional only</button><button class="cmplz-btn cmplz-view-preferences">View preferences</button></div>
+<script>
+const pick=c=>{document.cookie='choice='+c+'; path=/; max-age=86400'; document.querySelectorAll('.cmplz-cookiebanner').forEach(e=>e.remove());};
+document.querySelectorAll('.cmplz-accept').forEach(e=>e.onclick=()=>pick('accept'));
+document.querySelectorAll('.cmplz-deny').forEach(e=>e.onclick=()=>pick('reject'));
+if(/choice=/.test(document.cookie))document.querySelectorAll('.cmplz-cookiebanner').forEach(e=>e.remove());
+</script></body></html>

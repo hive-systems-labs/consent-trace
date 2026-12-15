@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fixture shop (synthetic)</title>
+<style>
+  body { font: 16px system-ui, sans-serif; margin: 40px; }
+  #consent-banner { position: fixed; left: 0; right: 0; bottom: 0; background: #16202a; color: #fff; padding: 18px 24px; }
+  #consent-banner button { margin-right: 8px; padding: 8px 14px; }
+</style>
+</head>
+<body>
+<h1>Fixture shop</h1>
+<p>A synthetic page used by the test suite. It deliberately misbehaves: one pixel fires before any choice.</p>
+<div id="consent-banner" role="dialog" aria-label="Cookie notice">
+  <p>We use cookies to measure visits and show relevant adverts.</p>
+  <button id="yes">Accept all</button>
+  <button id="no">Reject all</button>
+</div>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('consent', 'default', { ad_storage: 'denied', analytics_storage: 'denied' });
+
+  const banner = document.getElementById('consent-banner');
+  const ping = (url) => { new Image().src = url; };
+  const stored = (document.cookie.match(/fixture_consent=(\w+)/) || [])[1];
+
+  document.cookie = 'session_pref=1; path=/';
+  // The planted fault: an advertising hit before the visitor has chosen anything.
+  ping('https://www.facebook.com/tr/?id=1&ev=PageView');
+
+  function apply(choice) {
+    if (choice === 'accept') {
+      gtag('consent', 'update', { ad_storage: 'granted', analytics_storage: 'granted' });
+      document.cookie = '_ga=GA1.1.111.222; path=/; max-age=86400';
+      ping('https://www.google-analytics.com/g/collect?v=2&tid=G-FIXTURE&gcs=G111&gcd=13r3r3r3r5');
+    } else {
+      // Consent Mode "advanced": a cookieless ping that says consent was denied.
+      ping('https://www.google-analytics.com/g/collect?v=2&tid=G-FIXTURE&gcs=G100&gcd=13q3q3q3q5');
+    }
+  }
+  function choose(choice) {
+    document.cookie = 'fixture_consent=' + choice + '; path=/; max-age=86400';
+    banner.remove();
+    apply(choice);
+  }
+  if (stored) { banner.remove(); apply(stored); }
+  document.getElementById('yes').onclick = () => choose('accept');
+  document.getElementById('no').onclick = () => choose('reject');
+</script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Fixture: banner that forgets the choice</title></head>
+<body>
+<h1>Forgetful banner</h1>
+<div id="consent-banner" role="dialog">
+  <p>We use cookies for analytics.</p>
+  <button id="yes">Accept all</button>
+  <button id="no">Reject all</button>
+</div>
+<script>
+  // The choice is never stored, so the banner comes back on every load.
+  for (const id of ['yes', 'no']) {
+    document.getElementById(id).onclick = () => document.getElementById('consent-banner').remove();
+  }
+</script>
+</body>
+</html>

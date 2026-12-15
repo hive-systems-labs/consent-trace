@@ -1,0 +1,22 @@
+﻿<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Fixture: reject only exists in an invisible panel</title></head>
+<body>
+<h1>Hidden reject</h1>
+<div id="consent-banner" role="dialog">
+  <p>We use cookies.</p>
+  <button id="yes">Accept all</button>
+  <button id="manage">Manage settings</button>
+</div>
+<div id="panel" style="opacity:0; pointer-events:none; position:fixed; top:0; left:0">
+  <p>Cookie settings</p>
+  <button id="no">Reject all</button>
+</div>
+<script>
+  const done = (v) => { document.cookie = 'hidden_choice=' + v + '; path=/; max-age=86400'; document.getElementById('consent-banner').remove(); document.getElementById('panel').remove(); };
+  if (/hidden_choice=/.test(document.cookie)) { document.getElementById('consent-banner').remove(); document.getElementById('panel').remove(); }
+  document.getElementById('yes').onclick = () => done('accept');
+  document.getElementById('no').onclick = () => done('reject_from_invisible_panel');
+</script>
+</body>
+</html>

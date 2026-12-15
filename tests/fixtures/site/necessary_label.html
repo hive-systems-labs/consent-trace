@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Category labels, no reject button</title><style>body{font:16px sans-serif;margin:30px}#b{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px;z-index:50}#b button{margin-right:8px;padding:8px 14px}</style></head><body>
+<h1>Home</h1>
+<div id="b" role="dialog"><p>We use cookies. Choose which ones you allow.</p>
+<label style="cursor:pointer"><input type="checkbox" checked disabled> Strictly necessary</label>
+<label style="cursor:pointer"><input type="checkbox" id="stats" checked> Statistics</label>
+<label style="cursor:pointer"><input type="checkbox" id="mkt" checked> Marketing</label><br>
+<button id="sel">Allow selection</button><button id="a">Allow all</button></div>
+<script>const b=document.getElementById('b');const pick=c=>{document.cookie='choice='+c+'; path=/; max-age=86400'; b.remove();};
+document.getElementById('a').onclick=()=>pick('accept');
+document.getElementById('sel').onclick=()=>pick(document.getElementById('mkt').checked?'accept':'partial');
+if(/choice=/.test(document.cookie))b.remove();
+</script></body></html>

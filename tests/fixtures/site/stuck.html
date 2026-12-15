@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Fixture: banner that ignores reject</title></head>
+<body>
+<h1>Stuck banner</h1>
+<div id="consent-banner" role="dialog">
+  <p>This site uses cookies.</p>
+  <button id="yes">Accept all</button>
+  <button id="no">Reject all</button>
+</div>
+<script>
+  // Accept works. Reject does nothing, so the banner stays on screen.
+  document.getElementById('yes').onclick = () => {
+    document.cookie = 'stuck_consent=accept; path=/; max-age=86400';
+    document.getElementById('consent-banner').remove();
+  };
+  if (/stuck_consent=accept/.test(document.cookie)) document.getElementById('consent-banner').remove();
+</script>
+</body>
+</html>

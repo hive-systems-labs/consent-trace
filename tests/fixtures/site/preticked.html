@@ -1,0 +1,27 @@
+﻿<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Fixture: OneTrust-style banner whose panel is pre-ticked</title></head>
+<body>
+<h1>Pre-ticked preferences</h1>
+<div id="onetrust-banner-sdk" role="dialog">
+  <p>We use cookies to personalise content and ads.</p>
+  <button id="onetrust-accept-btn-handler">Accept All Cookies</button>
+  <button id="onetrust-pc-btn-handler">Cookie Settings</button>
+</div>
+<div id="onetrust-pc-sdk" hidden>
+  <label><input type="checkbox" checked> Performance cookies</label>
+  <label><input type="checkbox" checked> Targeting cookies</label>
+  <button class="save-preference-btn-handler">Confirm My Choices</button>
+</div>
+<script>
+  window.OneTrust = {};
+  const banner = document.getElementById('onetrust-banner-sdk'), panel = document.getElementById('onetrust-pc-sdk');
+  const store = (v) => { document.cookie = 'OptanonConsent=' + v + '; path=/; max-age=86400'; banner.remove(); panel.remove(); };
+  if (/OptanonConsent=/.test(document.cookie)) { banner.remove(); panel.remove(); }
+  document.getElementById('onetrust-accept-btn-handler').onclick = () => store('all');
+  document.getElementById('onetrust-pc-btn-handler').onclick = () => { panel.hidden = false; };
+  // Saving the panel as shown keeps both boxes ticked: that is an accept, not a reject.
+  document.querySelector('.save-preference-btn-handler').onclick = () => store('perf_and_ads');
+</script>
+</body>
+</html>

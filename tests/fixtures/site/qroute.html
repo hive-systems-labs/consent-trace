@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>index.php?page= style site</title>
+<style>#b{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px}</style></head>
+<body><div id="view"></div>
+<div id="b" role="dialog"><p>We use cookies for analytics and ads.</p>
+<button onclick="document.cookie='choice=accept; path=/; max-age=86400'; this.parentElement.remove()">Accept all</button>
+<a href="?page=cookie-policy">Decline</a></div>
+<script>
+const page = new URLSearchParams(location.search).get('page') || 'home';
+document.getElementById('view').innerHTML = '<h1>' + page + '</h1>';
+if (page === 'cookie-policy' || /choice=/.test(document.cookie)) document.getElementById('b').remove();
+</script></body></html>

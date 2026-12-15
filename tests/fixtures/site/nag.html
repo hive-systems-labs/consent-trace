@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Banner comes back after 3 s on the same page</title>
+<style>#b{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px}</style></head>
+<body><h1>Home</h1>
+<div id="b" role="dialog"><p id="t">We use cookies for ads.</p><button id="a">Accept all</button><button id="r">Reject all</button></div>
+<script>
+const b=document.getElementById('b');
+document.getElementById('a').onclick=()=>{document.cookie='choice=accept; path=/; max-age=86400'; b.style.display='none';};
+document.getElementById('r').onclick=()=>{document.cookie='choice=reject; path=/; max-age=86400'; b.style.display='none';
+  setTimeout(()=>{document.getElementById('t').textContent='Are you sure? You will miss personalised offers. We use cookies for ads.'; b.style.display='';},3000);};
+if(/choice=/.test(document.cookie))b.style.display='none';
+</script></body></html>

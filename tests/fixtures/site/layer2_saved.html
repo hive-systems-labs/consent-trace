@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Second layer that says you've rejected and asks OK</title><style>body{font:16px sans-serif;margin:30px}#b{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px;z-index:50}#b button{margin-right:8px;padding:8px 14px}</style></head><body>
+<h1>Home</h1>
+<div id="b" role="dialog"><p id="t">We and our advertising partners use cookies.</p>
+<span id="btns"><button id="a">Accept all</button><button id="r">Reject all</button></span></div>
+<script>
+const b=document.getElementById('b');
+const set=(k,v)=>document.cookie=k+'='+v+'; path=/; max-age=86400';
+document.getElementById('a').onclick=()=>{set('ads','accept');set('analytics','accept');b.remove();};
+document.getElementById('r').onclick=()=>{set('ads','reject');
+  document.getElementById('t').textContent="You've rejected advertising cookies. This site also uses its own analytics cookies.";
+  document.getElementById('btns').innerHTML='<button id="ok">OK</button>';
+  document.getElementById('ok').onclick=()=>{set('analytics','accept');b.remove();};};
+if(/analytics=/.test(document.cookie))b.remove();
+</script></body></html>

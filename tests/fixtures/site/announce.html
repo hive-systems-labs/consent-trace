@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Bakery announcement bar (no cookie banner)</title><style>body{font:16px sans-serif;margin:30px}#b{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px;z-index:50}#b button{margin-right:8px;padding:8px 14px}</style></head><body>
+<div id="bar" style="background:#fde;padding:10px"><span>Christmas cookie boxes ship free this week!</span>
+<button id="g">Got it</button></div>
+<h1>Bakery</h1><p>Fresh every morning.</p>
+<script>
+document.getElementById('g').onclick=()=>{document.cookie='bar_closed=1; path=/; max-age=86400';document.getElementById('bar').remove();};
+if(/bar_closed=/.test(document.cookie))document.getElementById('bar').remove();
+</script></body></html>

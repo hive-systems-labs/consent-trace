@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Iframe banner partly under the site's own bar</title>
+<style>
+#cmpframe{position:fixed;left:0;bottom:0;width:100%;height:160px;border:0;z-index:10}
+#own{position:fixed;right:0;bottom:20px;width:420px;height:120px;background:#ffd;border:2px solid #333;z-index:20;padding:8px}
+</style></head>
+<body><h1>Home</h1>
+<div id="own"><p>Site cookies: we need your OK.</p><button id="oa" style="width:300px;height:50px">Accept all</button></div>
+<iframe id="cmpframe" src="iframe_cover_inner.html"></iframe>
+<script>
+document.getElementById('oa').onclick=()=>{document.cookie='own=accept; path=/; max-age=86400'; document.getElementById('own').remove();};
+if(/own=/.test(document.cookie))document.getElementById('own').remove();
+window.addEventListener('message',e=>{if(e.data==='cmp-done')document.getElementById('cmpframe').remove();});
+if(/cmp=/.test(document.cookie))document.getElementById('cmpframe').remove();
+</script></body></html>

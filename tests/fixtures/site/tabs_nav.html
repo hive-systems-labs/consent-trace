@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Banner with tabs in a nav</title><style>body{font:16px sans-serif;margin:30px}#b{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px;z-index:50}#b button{margin-right:8px;padding:8px 14px}#b nav a{color:#fff;margin-right:12px}</style></head><body>
+<h1>Home</h1>
+<div id="b" role="dialog"><nav class="tabs"><a href="#c">Consent</a><a href="#d">Details</a><a href="#ab">About</a></nav>
+<p>We use cookies to measure visits and show adverts.</p>
+<div class="actions"><button id="a">Accept all</button><button id="r">Reject all</button></div></div>
+<script>const b=document.getElementById('b');const pick=c=>{document.cookie='choice='+c+'; path=/; max-age=86400'; b.remove();};
+document.getElementById('a').onclick=()=>pick('accept');document.getElementById('r').onclick=()=>pick('reject');
+if(/choice=/.test(document.cookie))b.remove();
+</script></body></html>

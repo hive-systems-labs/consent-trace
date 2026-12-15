@@ -1,0 +1,12 @@
+﻿<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Fixture: newsletter pop-up that mentions privacy</title></head>
+<body>
+<h1>Shop</h1>
+<div id="newsletter" role="dialog">
+  <p>Join our newsletter for 10% off. We respect your privacy.</p>
+  <button onclick="document.cookie='newsletter_closed=1; path=/'; this.parentElement.remove()">No thanks</button>
+  <button>Sign up</button>
+</div>
+</body>
+</html>

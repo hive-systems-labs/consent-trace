@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Short SPA, one promo</title>
+<style>.m{position:fixed;left:30%;top:20%;width:40%;background:#fff;border:2px solid #333;padding:20px}</style></head>
+<body><div id="root"><header><h1>Acme app</h1></header><main><p>The best tool for teams. Sign up today.</p>
+<div class="m" id="promo"><p>Summer sale: 20% off annual plans!</p>
+<button onclick="document.cookie='promo_closed=1; path=/; max-age=86400'; this.parentElement.remove()">No thanks</button></div>
+</main><footer><a href="/privacy">Privacy</a> · <a href="/cookies">Cookie policy</a></footer></div>
+<script>if(/promo_closed/.test(document.cookie))document.getElementById('promo').remove();</script>
+</body></html>

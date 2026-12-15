@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Hash-routed SPA</title>
+<style>#b{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px}</style></head>
+<body><div id="view"></div>
+<div id="b" role="dialog"><p>We use cookies for analytics and ads.</p>
+<button onclick="document.cookie='choice=accept; path=/; max-age=86400'; render()">Accept all</button>
+<a href="#/cookie-policy">Decline</a></div>
+<script>
+function render(){
+  const policy = location.hash === '#/cookie-policy';
+  document.getElementById('view').innerHTML = policy ? '<h1>Cookie policy</h1><p>Long policy text.</p>' : '<h1>Home</h1><p>Welcome.</p>';
+  // like many CMPs: no banner on the cookie policy page
+  document.getElementById('b').style.display = (policy || /choice=/.test(document.cookie)) ? 'none' : '';
+}
+window.addEventListener('hashchange', render); render();
+</script></body></html>

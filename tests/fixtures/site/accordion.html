@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>T</title><style>body{font:16px sans-serif;margin:0}.bar{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px;z-index:50}button{margin-right:8px;padding:8px 14px;cursor:pointer}</style></head><body><h1>Home</h1>
+<div id="b" class="bar" role="dialog" style="color:#fff"><p>We use cookies for analytics and advertising. Choose which ones you allow.</p>
+<button onclick="set('a');gone()">Accept all</button>
+<div class="cat"><button aria-expanded="false" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded')=='true'?'false':'true');this.nextElementSibling.nextElementSibling.hidden=!this.nextElementSibling.nextElementSibling.hidden">Strictly necessary cookies</button><input type="checkbox" checked disabled aria-label="necessary"><p hidden>Needed for the site to work.</p></div>
+<div class="cat"><button aria-expanded="false">Analytics cookies</button><input type="checkbox" aria-label="analytics"></div>
+<button onclick="set('r');gone()">Reject all</button></div><script>const set=v=>document.cookie="choice="+v+"; path=/; max-age=86400";const gone=()=>document.getElementById("b").remove();if(/choice=/.test(document.cookie))gone();</script></body></html>

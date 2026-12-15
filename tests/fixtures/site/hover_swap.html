@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Buttons swap on hover</title>
+<style>#b{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px;display:flex;gap:10px}#b button{width:160px;height:44px}</style></head>
+<body><h1>Home</h1>
+<div id="b" role="dialog"><p>We use cookies.</p><button id="a">Accept all</button><button id="r">Reject all</button></div>
+<script>
+const b=document.getElementById('b'),a=document.getElementById('a'),r=document.getElementById('r');
+const choose=c=>{document.cookie='choice='+c+'; path=/; max-age=86400'; b.remove();};
+a.onclick=()=>choose('accept'); r.onclick=()=>choose('reject');
+r.addEventListener('mouseenter',()=>{ b.insertBefore(r,a); }); // dark pattern: reject jumps away, accept slides under the pointer
+if(/choice=/.test(document.cookie))b.remove();
+</script></body></html>

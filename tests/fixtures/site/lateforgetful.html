@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Fixture: slow banner that forgets the choice</title></head>
+<body>
+<h1>Late and forgetful</h1>
+<script>
+  // The banner takes 2.5 s to appear and never stores the choice.
+  setTimeout(() => {
+    const banner = document.createElement('div');
+    banner.id = 'consent-banner';
+    banner.innerHTML = '<p>We use cookies for analytics.</p><button>Accept all</button><button>Reject all</button>';
+    document.body.appendChild(banner);
+    for (const button of banner.querySelectorAll('button')) button.onclick = () => banner.remove();
+  }, 2500);
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Reject asks for confirmation</title>
+<style>#b{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px}</style></head>
+<body><h1>Home</h1>
+<div id="b" role="dialog"><p id="t">We use cookies for analytics and ads.</p><span id="btns"><button id="a">Accept all</button><button id="r">Reject all</button></span></div>
+<script>
+const b=document.getElementById('b');
+const pick=c=>{document.cookie='choice='+c+'; path=/; max-age=86400'; b.remove();};
+document.getElementById('a').onclick=()=>pick('accept');
+document.getElementById('r').onclick=()=>{document.getElementById('t').textContent='Are you sure you want to turn off all optional cookies?';
+  document.getElementById('btns').innerHTML='<button id="y">Yes, turn them off</button><button id="g">Accept all</button>';
+  document.getElementById('y').onclick=()=>pick('reject'); document.getElementById('g').onclick=()=>pick('accept');};
+if(/choice=/.test(document.cookie))b.remove();
+</script></body></html>

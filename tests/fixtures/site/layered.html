@@ -1,0 +1,27 @@
+﻿<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Fixture: two banners, one after the other</title></head>
+<body>
+<h1>Layered banners</h1>
+<div id="layer-one" role="dialog">
+  <p>We and our partners use cookies for personalised advertising.</p>
+  <button id="agree">Yes, I agree</button>
+  <button id="disagree">I do not agree</button>
+</div>
+<div id="layer-two" role="dialog" hidden>
+  <p>Let us know you agree to cookies on this site.</p>
+  <button id="all">Accept all</button>
+  <a href="#settings" id="settings">No, take me to settings</a>
+</div>
+<script>
+  const done = (name) => new RegExp(name + '=1').test(document.cookie);
+  const one = document.getElementById('layer-one'), two = document.getElementById('layer-two');
+  const next = () => { document.cookie = 'layer_one=1; path=/; max-age=86400'; one.remove(); two.hidden = false; };
+  if (done('layer_one')) { one.remove(); two.hidden = false; }
+  if (done('layer_two')) two.remove();
+  document.getElementById('agree').onclick = next;
+  document.getElementById('disagree').onclick = next;
+  document.getElementById('all').onclick = () => { document.cookie = 'layer_two=1; path=/; max-age=86400'; two.remove(); };
+</script>
+</body>
+</html>

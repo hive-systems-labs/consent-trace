@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Bakery restock prompt (no cookie banner)</title><style>body{font:16px sans-serif;margin:30px}#b{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px;z-index:50}#b button{margin-right:8px;padding:8px 14px}</style></head><body>
+<h1>Holiday box</h1><p>Ginger, cinnamon, chocolate.</p>
+<div id="b" role="dialog"><p>Get notified when our holiday cookies are back in stock?</p>
+<button id="a">Allow</button><button id="r">No thanks</button></div>
+<script>
+const b=document.getElementById('b');
+const pick=c=>{localStorage.setItem('restock',c); b.remove();};
+document.getElementById('a').onclick=()=>pick('allow');document.getElementById('r').onclick=()=>pick('later');
+if(localStorage.getItem('restock'))b.remove();
+</script></body></html>

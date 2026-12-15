@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Fixture: banner at the bottom of a long page</title></head>
+<body>
+<h1>Banner below the fold</h1>
+<div style="height:3000px">Long article.</div>
+<div id="consent-banner" role="dialog">
+  <p>We use cookies.</p>
+  <button id="yes">Accept all</button>
+  <button id="no">Reject all</button>
+</div>
+<script>
+  addEventListener('scroll', () => { document.cookie = 'page_was_scrolled=1; path=/'; });
+  for (const id of ['yes', 'no']) document.getElementById(id).onclick = () => { document.cookie = 'fold_choice=' + id + '; path=/'; document.getElementById('consent-banner').remove(); };
+</script>
+</body>
+</html>

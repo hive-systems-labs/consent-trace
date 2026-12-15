@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>App prompt on a div-only page (no cookie banner)</title><style>body{font:16px sans-serif;margin:0}#p{position:fixed;top:20px;right:20px;background:#fff;border:1px solid #999;padding:16px;z-index:50}#p button{margin-right:8px;padding:8px 14px}</style></head><body>
+<div id="app">
+  <div class="header"><h1>Acme Shoes</h1></div>
+  <div class="content"><p>Spring collection is here.</p></div>
+  <div id="p" role="dialog"><p>Get the Acme app for faster checkout.</p>
+    <button id="a">Got it</button><button id="r">No thanks</button></div>
+  <footer><p>This site uses cookies for analytics. <a href="#">Privacy policy</a></p></footer>
+</div>
+<script>
+const p=document.getElementById('p');
+const pick=c=>{localStorage.setItem('app_prompt',c); p.remove();};
+document.getElementById('a').onclick=()=>pick('ok');document.getElementById('r').onclick=()=>pick('no');
+if(localStorage.getItem('app_prompt'))p.remove();
+</script></body></html>

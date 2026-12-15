@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Custom element buttons with slotted labels</title>
+<style>#b{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px}</style></head>
+<body><h1>Home</h1>
+<div id="b" role="dialog"><p>We use cookies for analytics.</p><x-btn id="a">Accept all</x-btn> <x-btn id="r">Reject all</x-btn></div>
+<script>
+customElements.define('x-btn', class extends HTMLElement{constructor(){super();this.attachShadow({mode:'open'}).innerHTML='<button style="padding:10px 16px"><slot></slot></button>';}});
+const b=document.getElementById('b');
+const pick=c=>{document.cookie='choice='+c+'; path=/; max-age=86400'; b.remove();};
+document.getElementById('a').onclick=()=>pick('accept'); document.getElementById('r').onclick=()=>pick('reject');
+if(/choice=/.test(document.cookie))b.remove();
+</script></body></html>

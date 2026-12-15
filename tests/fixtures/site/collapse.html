@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Banner collapses (max-height 0) when dismissed</title>
+<style>#b{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;overflow:hidden;max-height:200px;transition:max-height .3s}#b.gone{max-height:0}#b .in{padding:16px}</style></head>
+<body><h1>Home</h1>
+<div id="b" role="dialog"><div class="in"><p>We use cookies for analytics.</p><button id="a">Accept all</button><button id="r">Reject all</button></div></div>
+<script>
+const b=document.getElementById('b');
+const pick=c=>{document.cookie='choice='+c+'; path=/; max-age=86400'; b.classList.add('gone');};
+document.getElementById('a').onclick=()=>pick('accept'); document.getElementById('r').onclick=()=>pick('reject');
+if(/choice=/.test(document.cookie))b.classList.add('gone');
+</script></body></html>

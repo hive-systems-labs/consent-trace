@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Fixture: decline is a link to another page</title></head>
+<body>
+<h1>Decline goes elsewhere</h1>
+<div id="consent-banner" role="dialog">
+  <p>This site uses cookies.</p>
+  <button onclick="document.cookie='link_consent=1; path=/; max-age=86400'; this.parentElement.remove()">Accept all</button>
+  <a href="nobanner.html">Decline</a>
+</div>
+<script>if (/link_consent=1/.test(document.cookie)) document.getElementById('consent-banner').remove();</script>
+</body>
+</html>

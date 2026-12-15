@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Newsletter with consent wording</title>
+<style>#nl{position:fixed;left:30%;top:30%;width:40%;background:#fff;border:2px solid #333;padding:20px}</style></head>
+<body><h1>Shop</h1><p>No cookie banner on this site at all.</p>
+<div id="nl" role="dialog"><h2>Get 10% off</h2>
+<p>Join our newsletter. By subscribing you consent to receive marketing emails from us.</p>
+<input type="email" placeholder="email"><button>Subscribe</button>
+<button onclick="document.cookie='newsletter_closed=1; path=/; max-age=86400'; this.parentElement.remove()">No thanks</button></div>
+<script>if(/newsletter_closed/.test(document.cookie))document.getElementById('nl').remove();</script>
+</body></html>

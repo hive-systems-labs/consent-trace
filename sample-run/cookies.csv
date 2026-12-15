@@ -1,0 +1,705 @@
+﻿site,url,scenario,name,domain,party,vendor,purpose,session,expires_days,secure,http_only,same_site,value_length
+www.cookieyes.com,https://www.cookieyes.com,baseline,cookieyes-consent,.cookieyes.com,first,CookieYes,consent,no,365.0,yes,no,Strict,175
+www.cookieyes.com,https://www.cookieyes.com,reject,cookieyes-consent,.cookieyes.com,first,CookieYes,consent,no,365.0,yes,no,Strict,178
+www.cookieyes.com,https://www.cookieyes.com,accept,cookieyes-consent,.cookieyes.com,first,CookieYes,consent,no,365.0,yes,no,Strict,183
+www.cookieyes.com,https://www.cookieyes.com,accept,_gcl_au,.cookieyes.com,first,Google Ads,advertising,no,90.0,no,no,Lax,25
+www.cookieyes.com,https://www.cookieyes.com,accept,_ga,.cookieyes.com,first,Google Analytics,analytics,no,400.0,no,no,Lax,26
+www.cookieyes.com,https://www.cookieyes.com,accept,__cf_bm,.bzrcdn.openai.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.cookieyes.com,https://www.cookieyes.com,accept,_cfuvid,.bzrcdn.openai.com,third,Cloudflare,security,yes,,yes,yes,None,114
+www.cookieyes.com,https://www.cookieyes.com,accept,__obref,.cookieyes.com,first,,,no,365.0,yes,no,None,36
+www.cookieyes.com,https://www.cookieyes.com,accept,_fbp,.cookieyes.com,first,Meta Pixel,advertising,no,90.0,no,no,Lax,36
+www.cookieyes.com,https://www.cookieyes.com,accept,_clck,.cookieyes.com,first,Microsoft Clarity,session_replay,no,365.0,no,no,Lax,28
+www.cookieyes.com,https://www.cookieyes.com,accept,MUID,.bing.com,third,Microsoft (set by Clarity and by Advertising),advertising,no,390.0,yes,no,None,32
+www.cookieyes.com,https://www.cookieyes.com,accept,MR,.c.bing.com,third,Microsoft Clarity,session_replay,no,7.0,yes,no,None,1
+www.cookieyes.com,https://www.cookieyes.com,accept,SRM_B,.c.bing.com,third,,,no,390.0,yes,no,None,32
+www.cookieyes.com,https://www.cookieyes.com,accept,SM,.c.clarity.ms,third,Microsoft Clarity,session_replay,yes,,yes,no,None,1
+www.cookieyes.com,https://www.cookieyes.com,accept,MUID,.clarity.ms,third,Microsoft (set by Clarity and by Advertising),advertising,no,390.0,yes,no,None,32
+www.cookieyes.com,https://www.cookieyes.com,accept,MR,.c.clarity.ms,third,Microsoft Clarity,session_replay,no,7.0,yes,no,None,1
+www.cookieyes.com,https://www.cookieyes.com,accept,ANONCHK,.c.clarity.ms,third,Microsoft Clarity,session_replay,no,0.0,yes,no,None,1
+www.cookieyes.com,https://www.cookieyes.com,accept,intercom-id-q4y62t6c,.cookieyes.com,first,Intercom,marketing,no,270.0,no,no,Lax,36
+www.cookieyes.com,https://www.cookieyes.com,accept,intercom-session-q4y62t6c,.cookieyes.com,first,Intercom,marketing,no,7.0,no,no,Lax,0
+www.cookieyes.com,https://www.cookieyes.com,accept,intercom-device-id-q4y62t6c,.cookieyes.com,first,Intercom,marketing,no,270.0,no,no,Lax,36
+www.cookieyes.com,https://www.cookieyes.com,accept,__cf_bm,.bzr.openai.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.cookieyes.com,https://www.cookieyes.com,accept,_cfuvid,.bzr.openai.com,third,Cloudflare,security,yes,,yes,yes,None,114
+www.cookieyes.com,https://www.cookieyes.com,accept,_ga_JHY6QRJHCW,.cookieyes.com,first,Google Analytics,analytics,no,400.0,no,no,Lax,53
+www.cookieyes.com,https://www.cookieyes.com,accept,IDE,.doubleclick.net,third,Google DoubleClick,advertising,no,390.0,yes,yes,None,64
+www.cookieyes.com,https://www.cookieyes.com,accept,_clsk,.cookieyes.com,first,Microsoft Clarity,session_replay,no,1.0,no,no,Lax,55
+www.cookiebot.com,https://www.cookiebot.com,baseline,__cf_bm,.www.cookiebot.com,first,Cloudflare,security,no,0.0,yes,yes,None,199
+www.cookiebot.com,https://www.cookiebot.com,reject,__cf_bm,.www.cookiebot.com,first,Cloudflare,security,no,0.0,yes,yes,None,199
+www.cookiebot.com,https://www.cookiebot.com,reject,CookieConsent,www.cookiebot.com,first,Cookiebot (or a library using the same name),consent,no,365.0,yes,no,Lax,215
+www.cookiebot.com,https://www.cookiebot.com,reject,CrossConsent,.cookiebot.com,first,,,no,365.0,yes,no,Lax,215
+www.cookiebot.com,https://www.cookiebot.com,accept,taboola_session_id,.taboola.com,third,Taboola,advertising,yes,,yes,no,None,203
+www.cookiebot.com,https://www.cookiebot.com,accept,__cf_bm,.www.cookiebot.com,first,Cloudflare,security,no,0.0,yes,yes,None,199
+www.cookiebot.com,https://www.cookiebot.com,accept,CookieConsent,www.cookiebot.com,first,Cookiebot (or a library using the same name),consent,no,365.0,yes,no,Lax,212
+www.cookiebot.com,https://www.cookiebot.com,accept,_ga,.cookiebot.com,first,Google Analytics,analytics,no,400.0,no,no,Lax,26
+www.cookiebot.com,https://www.cookiebot.com,accept,CrossConsent,.cookiebot.com,first,,,no,365.0,yes,no,Lax,212
+www.cookiebot.com,https://www.cookiebot.com,accept,FPID,.cookiebot.com,first,Google Analytics (server-side),analytics,no,400.0,yes,yes,Lax,65
+www.cookiebot.com,https://www.cookiebot.com,accept,FPLC,.cookiebot.com,first,Google Analytics (server-side),analytics,no,0.8,yes,no,Lax,140
+www.cookiebot.com,https://www.cookiebot.com,accept,FPGSID,.cookiebot.com,first,Google Analytics (server-side),analytics,no,0.0,yes,no,Strict,59
+www.cookiebot.com,https://www.cookiebot.com,accept,cb_mktg,.cookiebot.com,first,,,no,31.0,yes,no,Strict,383
+www.cookiebot.com,https://www.cookiebot.com,accept,_gcl_au,.cookiebot.com,first,Google Ads,advertising,no,90.0,no,no,Lax,25
+www.cookiebot.com,https://www.cookiebot.com,accept,userlang,www.cookiebot.com,first,,,no,29.0,no,no,Lax,2
+www.cookiebot.com,https://www.cookiebot.com,accept,__cf_bm,.bzrcdn.openai.com,third,Cloudflare,security,no,0.0,yes,yes,None,197
+www.cookiebot.com,https://www.cookiebot.com,accept,_cfuvid,.bzrcdn.openai.com,third,Cloudflare,security,yes,,yes,yes,None,112
+www.cookiebot.com,https://www.cookiebot.com,accept,__obref,.cookiebot.com,first,,,no,365.0,yes,no,None,36
+www.cookiebot.com,https://www.cookiebot.com,accept,dd_anonymous_id,.cookiebot.com,first,,,no,365.0,yes,no,Lax,36
+www.cookiebot.com,https://www.cookiebot.com,accept,__cf_bm,.g2crowd.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.cookiebot.com,https://www.cookiebot.com,accept,_hjSession_3357678,.cookiebot.com,first,Hotjar,session_replay,no,0.0,yes,no,None,148
+www.cookiebot.com,https://www.cookiebot.com,accept,bcookie,.linkedin.com,third,LinkedIn,advertising,no,365.0,yes,no,None,42
+www.cookiebot.com,https://www.cookiebot.com,accept,li_gc,.linkedin.com,third,LinkedIn,advertising,no,180.0,yes,no,None,72
+www.cookiebot.com,https://www.cookiebot.com,accept,lidc,.linkedin.com,third,LinkedIn,advertising,no,1.0,yes,no,None,108
+www.cookiebot.com,https://www.cookiebot.com,accept,__cf_bm,.linkedin.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.cookiebot.com,https://www.cookiebot.com,accept,_fbp,.cookiebot.com,first,Meta Pixel,advertising,no,90.0,no,no,Lax,36
+www.cookiebot.com,https://www.cookiebot.com,accept,__adroll,.d.adroll.com,third,,,no,395.0,yes,yes,None,45
+www.cookiebot.com,https://www.cookiebot.com,accept,receive-cookie-deprecation,.d.adroll.com,third,,,no,395.0,yes,yes,None,1
+www.cookiebot.com,https://www.cookiebot.com,accept,receive-cookie-deprecation,.adroll.com,third,,,no,395.0,yes,yes,None,1
+www.cookiebot.com,https://www.cookiebot.com,accept,__adroll_shared,.adroll.com,third,,,no,395.0,yes,yes,None,45
+www.cookiebot.com,https://www.cookiebot.com,accept,__adroll_fpc,.cookiebot.com,first,,,no,365.2,no,no,Lax,46
+www.cookiebot.com,https://www.cookiebot.com,accept,__cf_bm,.g2.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.cookiebot.com,https://www.cookiebot.com,accept,t_gid,.taboola.com,third,Taboola,advertising,no,365.0,yes,no,None,49
+www.cookiebot.com,https://www.cookiebot.com,accept,t_pt_gid,.taboola.com,third,Taboola,advertising,no,365.0,yes,no,None,49
+www.cookiebot.com,https://www.cookiebot.com,accept,MUID,.bing.com,third,Microsoft (set by Clarity and by Advertising),advertising,no,390.0,yes,no,None,32
+www.cookiebot.com,https://www.cookiebot.com,accept,TapAd_TS,.tapad.com,third,,,no,60.0,yes,no,None,13
+www.cookiebot.com,https://www.cookiebot.com,accept,TapAd_DID,.tapad.com,third,,,no,60.0,yes,no,None,36
+www.cookiebot.com,https://www.cookiebot.com,accept,CMID,.casalemedia.com,third,,,no,365.0,yes,no,None,24
+www.cookiebot.com,https://www.cookiebot.com,accept,CMPS,.casalemedia.com,third,,,no,90.0,yes,no,None,4
+www.cookiebot.com,https://www.cookiebot.com,accept,CMPRO,.casalemedia.com,third,,,no,90.0,yes,no,None,4
+www.cookiebot.com,https://www.cookiebot.com,accept,SERVERID,.eyeota.net,third,,,no,0.0,yes,yes,None,8
+www.cookiebot.com,https://www.cookiebot.com,accept,TapAd_3WAY_SYNCS,.tapad.com,third,,,no,60.0,yes,no,None,0
+www.cookiebot.com,https://www.cookiebot.com,accept,KRTBCOOKIE_10,.pubmatic.com,third,,,no,90.0,yes,no,None,214
+www.cookiebot.com,https://www.cookiebot.com,accept,AMP_MKTG_7041823e70,.cookiebot.com,first,Amplitude,analytics,no,365.0,no,no,Lax,8
+www.cookiebot.com,https://www.cookiebot.com,accept,__cf_bm,.bzr.openai.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.cookiebot.com,https://www.cookiebot.com,accept,_cfuvid,.bzr.openai.com,third,Cloudflare,security,yes,,yes,yes,None,114
+www.cookiebot.com,https://www.cookiebot.com,accept,_ga_WX15RJ0HZZ,.cookiebot.com,first,Google Analytics,analytics,no,400.0,no,no,Lax,45
+www.cookiebot.com,https://www.cookiebot.com,accept,_hjSessionUser_3357678,.cookiebot.com,first,Hotjar,session_replay,no,365.0,yes,no,None,116
+www.cookiebot.com,https://www.cookiebot.com,accept,_uetsid,.cookiebot.com,first,Microsoft Advertising,advertising,no,1.0,no,no,Lax,32
+www.cookiebot.com,https://www.cookiebot.com,accept,IDE,.doubleclick.net,third,Google DoubleClick,advertising,no,390.0,yes,yes,None,64
+www.cookiebot.com,https://www.cookiebot.com,accept,_uetvid,.cookiebot.com,first,Microsoft Advertising,advertising,no,390.0,no,no,Lax,32
+www.cookiebot.com,https://www.cookiebot.com,accept,__ar_v4,.www.cookiebot.com,first,,,no,365.0,no,no,Lax,77
+www.cookiebot.com,https://www.cookiebot.com,accept,PugT,.pubmatic.com,third,,,no,30.0,yes,no,None,10
+www.cookiebot.com,https://www.cookiebot.com,accept,AMP_7041823e70,.cookiebot.com,first,Amplitude,analytics,no,365.0,no,no,Lax,336
+www.cookiebot.com,https://www.cookiebot.com,accept,_ga_4SBCRNPYYR,.cookiebot.com,first,Google Analytics,analytics,no,400.0,no,no,Lax,54
+www.cookiebot.com,https://www.cookiebot.com,accept,visitor_id1012702,.pardot.com,third,,,no,400.0,yes,no,None,9
+www.cookiebot.com,https://www.cookiebot.com,accept,visitor_id1012702-hash,.pardot.com,third,,,no,400.0,yes,no,None,104
+www.cookiebot.com,https://www.cookiebot.com,accept,lpv1012702,pi.pardot.com,third,,,no,0.0,yes,no,None,38
+www.cookiebot.com,https://www.cookiebot.com,accept,visitor_id1012702,www.cookiebot.com,first,,,no,400.0,no,no,Lax,9
+www.cookiebot.com,https://www.cookiebot.com,accept,visitor_id1012702-hash,www.cookiebot.com,first,,,no,400.0,no,no,Lax,104
+www.cookiebot.com,https://www.cookiebot.com,accept,visitor_id1012702,resources.cookiebot.com,first,,,no,400.0,yes,no,None,9
+www.cookiebot.com,https://www.cookiebot.com,accept,visitor_id1012702-hash,resources.cookiebot.com,first,,,no,400.0,yes,no,None,104
+complianz.io,https://complianz.io,baseline,__cf_bm,.hs-scripts.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+complianz.io,https://complianz.io,baseline,__cf_bm,.usemessages.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+complianz.io,https://complianz.io,baseline,__cf_bm,.hs-analytics.net,third,Cloudflare,security,no,0.0,yes,yes,None,199
+complianz.io,https://complianz.io,baseline,__cf_bm,.hs-banner.com,third,Cloudflare,security,no,0.0,yes,yes,None,198
+complianz.io,https://complianz.io,baseline,__hstc,complianz.io,first,HubSpot,analytics,no,180.0,no,no,Lax,86
+complianz.io,https://complianz.io,baseline,hubspotutk,complianz.io,first,HubSpot,analytics,no,180.0,no,no,Lax,32
+complianz.io,https://complianz.io,baseline,__hssrc,complianz.io,first,HubSpot,analytics,yes,,no,no,Lax,1
+complianz.io,https://complianz.io,baseline,__hssc,complianz.io,first,HubSpot,analytics,no,0.0,no,no,Lax,25
+complianz.io,https://complianz.io,baseline,__cf_bm,.hubspot.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+complianz.io,https://complianz.io,baseline,cmplz_policy_id,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,2
+complianz.io,https://complianz.io,reject,__cf_bm,.hs-scripts.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+complianz.io,https://complianz.io,reject,__cf_bm,.usemessages.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+complianz.io,https://complianz.io,reject,__cf_bm,.hs-banner.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+complianz.io,https://complianz.io,reject,__cf_bm,.hs-analytics.net,third,Cloudflare,security,no,0.0,yes,yes,None,198
+complianz.io,https://complianz.io,reject,__hstc,complianz.io,first,HubSpot,analytics,no,180.0,no,no,Lax,86
+complianz.io,https://complianz.io,reject,hubspotutk,complianz.io,first,HubSpot,analytics,no,180.0,no,no,Lax,32
+complianz.io,https://complianz.io,reject,__hssrc,complianz.io,first,HubSpot,analytics,yes,,no,no,Lax,1
+complianz.io,https://complianz.io,reject,__cf_bm,.hubspot.com,third,Cloudflare,security,no,0.0,yes,yes,None,198
+complianz.io,https://complianz.io,reject,cmplz_policy_id,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,2
+complianz.io,https://complianz.io,reject,cmplz_banner-status,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,9
+complianz.io,https://complianz.io,reject,cmplz_marketing,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,4
+complianz.io,https://complianz.io,reject,wp_consent_marketing,complianz.io,first,,,no,30.0,yes,no,Lax,4
+complianz.io,https://complianz.io,reject,cmplz_statistics,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,4
+complianz.io,https://complianz.io,reject,wp_consent_statistics,complianz.io,first,,,no,30.0,yes,no,Lax,4
+complianz.io,https://complianz.io,reject,wp_consent_statistics-anonymous,complianz.io,first,,,no,30.0,yes,no,Lax,5
+complianz.io,https://complianz.io,reject,cmplz_preferences,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,4
+complianz.io,https://complianz.io,reject,wp_consent_preferences,complianz.io,first,,,no,30.0,yes,no,Lax,4
+complianz.io,https://complianz.io,reject,cmplz_functional,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,5
+complianz.io,https://complianz.io,reject,wp_consent_functional,complianz.io,first,,,no,30.0,yes,no,Lax,5
+complianz.io,https://complianz.io,reject,cmplz_consented_services,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,0
+complianz.io,https://complianz.io,reject,wpgmza-api-consent-given,complianz.io,first,,,no,365.0,yes,no,Lax,1
+complianz.io,https://complianz.io,reject,cmplz_saved_categories,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,14
+complianz.io,https://complianz.io,reject,cmplz_saved_services,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,2
+complianz.io,https://complianz.io,reject,cmplz_id,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,7
+complianz.io,https://complianz.io,reject,__hssc,complianz.io,first,HubSpot,analytics,no,0.0,no,no,Lax,25
+complianz.io,https://complianz.io,accept,__cf_bm,.hs-scripts.com,third,Cloudflare,security,no,0.0,yes,yes,None,198
+complianz.io,https://complianz.io,accept,__cf_bm,.hs-analytics.net,third,Cloudflare,security,no,0.0,yes,yes,None,199
+complianz.io,https://complianz.io,accept,__cf_bm,.usemessages.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+complianz.io,https://complianz.io,accept,__cf_bm,.hs-banner.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+complianz.io,https://complianz.io,accept,__hstc,complianz.io,first,HubSpot,analytics,no,180.0,no,no,Lax,86
+complianz.io,https://complianz.io,accept,hubspotutk,complianz.io,first,HubSpot,analytics,no,180.0,no,no,Lax,32
+complianz.io,https://complianz.io,accept,__hssrc,complianz.io,first,HubSpot,analytics,yes,,no,no,Lax,1
+complianz.io,https://complianz.io,accept,__cf_bm,.hubspot.com,third,Cloudflare,security,no,0.0,yes,yes,None,198
+complianz.io,https://complianz.io,accept,cmplz_policy_id,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,2
+complianz.io,https://complianz.io,accept,cmplz_consented_services,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,0
+complianz.io,https://complianz.io,accept,cmplz_marketing,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,5
+complianz.io,https://complianz.io,accept,wpgmza-api-consent-given,complianz.io,first,,,no,365.0,yes,no,Lax,1
+complianz.io,https://complianz.io,accept,wp_consent_marketing,complianz.io,first,,,no,30.0,yes,no,Lax,5
+complianz.io,https://complianz.io,accept,_fbp,complianz.io,first,Meta Pixel,advertising,no,90.0,yes,no,Lax,29
+complianz.io,https://complianz.io,accept,cmplz_statistics,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,5
+complianz.io,https://complianz.io,accept,wp_consent_statistics,complianz.io,first,,,no,30.0,yes,no,Lax,5
+complianz.io,https://complianz.io,accept,wp_consent_statistics-anonymous,complianz.io,first,,,no,30.0,yes,no,Lax,5
+complianz.io,https://complianz.io,accept,cmplz_preferences,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,5
+complianz.io,https://complianz.io,accept,wp_consent_preferences,complianz.io,first,,,no,30.0,yes,no,Lax,5
+complianz.io,https://complianz.io,accept,cmplz_functional,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,5
+complianz.io,https://complianz.io,accept,wp_consent_functional,complianz.io,first,,,no,30.0,yes,no,Lax,5
+complianz.io,https://complianz.io,accept,cmplz_banner-status,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,9
+complianz.io,https://complianz.io,accept,_ga,.complianz.io,first,Google Analytics,analytics,no,400.0,yes,no,None,26
+complianz.io,https://complianz.io,accept,_gcl_au,.complianz.io,first,Google Ads,advertising,no,90.0,no,no,Lax,24
+complianz.io,https://complianz.io,accept,cmplz_saved_categories,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,53
+complianz.io,https://complianz.io,accept,cmplz_saved_services,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,2
+complianz.io,https://complianz.io,accept,_ttp,.tiktok.com,third,TikTok,advertising,no,90.0,yes,no,None,41
+complianz.io,https://complianz.io,accept,cmplz_id,complianz.io,first,Complianz,consent,no,365.0,yes,no,Lax,7
+complianz.io,https://complianz.io,accept,_tt_enable_cookie,.complianz.io,first,TikTok,advertising,no,90.0,no,no,Lax,1
+complianz.io,https://complianz.io,accept,_ttp,.complianz.io,first,TikTok,advertising,no,90.0,no,no,Lax,46
+complianz.io,https://complianz.io,accept,_ga_HSF5X8LB5V,.complianz.io,first,Google Analytics,analytics,no,400.0,yes,no,None,54
+complianz.io,https://complianz.io,accept,IDE,.doubleclick.net,third,Google DoubleClick,advertising,no,390.0,yes,yes,None,64
+complianz.io,https://complianz.io,accept,__hssc,complianz.io,first,HubSpot,analytics,no,0.0,no,no,Lax,25
+complianz.io,https://complianz.io,accept,ttcsid,.complianz.io,first,TikTok,advertising,no,90.0,no,no,Lax,82
+complianz.io,https://complianz.io,accept,ttcsid_DAJUVTRC77U98E0UOC0G,.complianz.io,first,TikTok,advertising,no,90.0,no,no,Lax,53
+www.hotjar.com,https://www.hotjar.com,baseline,__cf_bm,.invite.contentsquare.com,first,Cloudflare,security,no,0.0,yes,yes,None,199
+www.hotjar.com,https://www.hotjar.com,baseline,pscd,.contentsquare.com,first,,,no,90.0,no,no,Lax,24
+www.hotjar.com,https://www.hotjar.com,baseline,__cf_bm,.partnerlinks.io,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.hotjar.com,https://www.hotjar.com,baseline,__cf_bm,.grsm.io,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.hotjar.com,https://www.hotjar.com,baseline,OptanonConsent,.contentsquare.com,first,OneTrust,consent,no,365.0,no,no,Lax,945
+www.hotjar.com,https://www.hotjar.com,reject,__cf_bm,.invite.contentsquare.com,first,Cloudflare,security,no,0.0,yes,yes,None,198
+www.hotjar.com,https://www.hotjar.com,reject,pscd,.contentsquare.com,first,,,no,90.0,no,no,Lax,24
+www.hotjar.com,https://www.hotjar.com,reject,__cf_bm,.partnerlinks.io,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.hotjar.com,https://www.hotjar.com,reject,__cf_bm,.grsm.io,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.hotjar.com,https://www.hotjar.com,reject,OptanonAlertBoxClosed,.contentsquare.com,first,OneTrust,consent,no,365.0,no,no,Lax,24
+www.hotjar.com,https://www.hotjar.com,reject,OptanonConsent,.contentsquare.com,first,OneTrust,consent,no,365.0,no,no,Lax,938
+www.hotjar.com,https://www.hotjar.com,accept,__cf_bm,.invite.contentsquare.com,first,Cloudflare,security,no,0.0,yes,yes,None,198
+www.hotjar.com,https://www.hotjar.com,accept,pscd,.contentsquare.com,first,,,no,90.0,no,no,Lax,24
+www.hotjar.com,https://www.hotjar.com,accept,__cf_bm,.partnerlinks.io,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.hotjar.com,https://www.hotjar.com,accept,__cf_bm,.grsm.io,third,Cloudflare,security,no,0.0,yes,yes,None,198
+www.hotjar.com,https://www.hotjar.com,accept,OptanonAlertBoxClosed,.contentsquare.com,first,OneTrust,consent,no,365.0,no,no,Lax,24
+www.hotjar.com,https://www.hotjar.com,accept,__cf_bm,.apollo.io,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.hotjar.com,https://www.hotjar.com,accept,__cf_bm,.g2crowd.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.hotjar.com,https://www.hotjar.com,accept,__cf_bm,.bzrcdn.openai.com,third,Cloudflare,security,no,0.0,yes,yes,None,198
+www.hotjar.com,https://www.hotjar.com,accept,_cfuvid,.bzrcdn.openai.com,third,Cloudflare,security,yes,,yes,yes,None,113
+www.hotjar.com,https://www.hotjar.com,accept,_ga,.contentsquare.com,first,Google Analytics,analytics,no,400.0,no,no,Lax,25
+www.hotjar.com,https://www.hotjar.com,accept,_cs_c,.contentsquare.com,first,Contentsquare,session_replay,no,395.4,no,no,Lax,1
+www.hotjar.com,https://www.hotjar.com,accept,_cs_cvars,.contentsquare.com,first,Contentsquare,session_replay,yes,,no,no,Lax,21
+www.hotjar.com,https://www.hotjar.com,accept,sa-user-id,tags.srv.stackadapt.com,third,,,no,365.0,yes,no,None,86
+www.hotjar.com,https://www.hotjar.com,accept,sa-user-id,.srv.stackadapt.com,third,,,no,365.0,yes,no,None,86
+www.hotjar.com,https://www.hotjar.com,accept,sa-user-id-v2,tags.srv.stackadapt.com,third,,,no,365.0,yes,no,None,81
+www.hotjar.com,https://www.hotjar.com,accept,sa-user-id-v2,.srv.stackadapt.com,third,,,no,365.0,yes,no,None,81
+www.hotjar.com,https://www.hotjar.com,accept,sa-user-id-v4,tags.srv.stackadapt.com,third,,,no,365.0,yes,no,None,114
+www.hotjar.com,https://www.hotjar.com,accept,sa-user-id-v4,.srv.stackadapt.com,third,,,no,365.0,yes,no,None,114
+www.hotjar.com,https://www.hotjar.com,accept,__obref,.contentsquare.com,first,,,no,365.0,yes,no,None,36
+www.hotjar.com,https://www.hotjar.com,accept,__cf_bm,.g2.com,third,Cloudflare,security,no,0.0,yes,yes,None,198
+www.hotjar.com,https://www.hotjar.com,accept,_hjHasCachedUserAttributes,.contentsquare.com,first,Hotjar,session_replay,yes,,no,no,Lax,4
+www.hotjar.com,https://www.hotjar.com,accept,bcookie,.linkedin.com,third,LinkedIn,advertising,no,365.0,yes,no,None,42
+www.hotjar.com,https://www.hotjar.com,accept,li_gc,.linkedin.com,third,LinkedIn,advertising,no,180.0,yes,no,None,72
+www.hotjar.com,https://www.hotjar.com,accept,lidc,.linkedin.com,third,LinkedIn,advertising,no,1.0,yes,no,None,108
+www.hotjar.com,https://www.hotjar.com,accept,__cf_bm,.linkedin.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.hotjar.com,https://www.hotjar.com,accept,sa-user-id,contentsquare.com,first,,,no,365.0,yes,no,Lax,88
+www.hotjar.com,https://www.hotjar.com,accept,sa-user-id-v2,contentsquare.com,first,,,no,365.0,yes,no,Lax,89
+www.hotjar.com,https://www.hotjar.com,accept,sa-user-id-v4,contentsquare.com,first,,,no,365.0,yes,no,Lax,118
+www.hotjar.com,https://www.hotjar.com,accept,_mkto_trk,.contentsquare.com,first,Marketo,marketing,no,400.0,no,no,Lax,76
+www.hotjar.com,https://www.hotjar.com,accept,_fbp,.contentsquare.com,first,Meta Pixel,advertising,no,90.0,no,no,Lax,37
+www.hotjar.com,https://www.hotjar.com,accept,_tb_vid,contentsquare.com,first,,,no,365.0,yes,yes,Lax,36
+www.hotjar.com,https://www.hotjar.com,accept,_tb_sid,contentsquare.com,first,,,no,0.0,yes,yes,Lax,36
+www.hotjar.com,https://www.hotjar.com,accept,_tb_lp,contentsquare.com,first,,,no,0.0,yes,yes,Lax,29
+www.hotjar.com,https://www.hotjar.com,accept,cb_user_id,.contentsquare.com,first,,,no,365.0,no,no,Lax,4
+www.hotjar.com,https://www.hotjar.com,accept,cb_group_id,.contentsquare.com,first,,,no,365.0,no,no,Lax,4
+www.hotjar.com,https://www.hotjar.com,accept,cb_anonymous_id,.contentsquare.com,first,,,no,365.0,no,no,Lax,42
+www.hotjar.com,https://www.hotjar.com,accept,_iidt,.fpjs.io,third,,,no,365.0,yes,yes,None,120
+www.hotjar.com,https://www.hotjar.com,accept,_vid_t,.contentsquare.com,first,,,no,365.0,no,no,Lax,120
+www.hotjar.com,https://www.hotjar.com,accept,vid,.contentsquare.com,first,,,no,0.0,yes,no,None,36
+www.hotjar.com,https://www.hotjar.com,accept,_pf_ses.208c,.contentsquare.com,first,,,no,0.0,yes,no,None,1
+www.hotjar.com,https://www.hotjar.com,accept,__cf_bm,.bzr.openai.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.hotjar.com,https://www.hotjar.com,accept,_cfuvid,.bzr.openai.com,third,Cloudflare,security,yes,,yes,yes,None,114
+www.hotjar.com,https://www.hotjar.com,accept,_hp5_meta.236035469,.contentsquare.com,first,Heap,analytics,no,394.4,yes,no,None,328
+www.hotjar.com,https://www.hotjar.com,accept,OptanonConsent,.contentsquare.com,first,OneTrust,consent,no,365.0,no,no,Lax,930
+www.hotjar.com,https://www.hotjar.com,accept,_gcl_au,.contentsquare.com,first,Google Ads,advertising,no,90.0,no,no,Lax,58
+www.hotjar.com,https://www.hotjar.com,accept,_ga_TYEHV2JXFT,.contentsquare.com,first,Google Analytics,analytics,no,365.0,no,no,Lax,45
+www.hotjar.com,https://www.hotjar.com,accept,_ga_EWEKEX2PFL,.contentsquare.com,first,Google Analytics,analytics,no,400.0,no,no,Lax,45
+www.hotjar.com,https://www.hotjar.com,accept,_cs_id,.contentsquare.com,first,Contentsquare,session_replay,no,395.4,no,no,Lax,100
+www.hotjar.com,https://www.hotjar.com,accept,_cs_s,.contentsquare.com,first,Contentsquare,session_replay,no,0.0,no,no,Lax,21
+www.hotjar.com,https://www.hotjar.com,accept,_cs_s_ctx,.contentsquare.com,first,Contentsquare,session_replay,no,0.0,no,no,Lax,83
+www.hotjar.com,https://www.hotjar.com,accept,_rdt_uuid,.contentsquare.com,first,Reddit,advertising,no,90.0,yes,no,Strict,50
+www.hotjar.com,https://www.hotjar.com,accept,_hp5_let.236035469,.contentsquare.com,first,Heap,analytics,no,394.4,yes,no,None,13
+www.hotjar.com,https://www.hotjar.com,accept,_hp5_event_props.236035469,.contentsquare.com,first,Heap,analytics,no,394.4,yes,no,None,128
+www.hotjar.com,https://www.hotjar.com,accept,_pf_id.208c,.contentsquare.com,first,,,no,0.0,yes,no,None,152
+www.hotjar.com,https://www.hotjar.com,accept,_rdt_pn,.contentsquare.com,first,,,no,90.0,yes,no,Strict,69
+www.usercentrics.com,https://www.usercentrics.com,baseline,__cf_bm,.www.usercentrics.com,first,Cloudflare,security,no,0.0,yes,yes,None,199
+www.usercentrics.com,https://www.usercentrics.com,baseline,__cf_bm,.usercentrics.com,first,Cloudflare,security,no,0.0,yes,yes,None,199
+www.usercentrics.com,https://www.usercentrics.com,reject,__cf_bm,.www.usercentrics.com,first,Cloudflare,security,no,0.0,yes,yes,None,198
+www.usercentrics.com,https://www.usercentrics.com,reject,__cf_bm,.usercentrics.com,first,Cloudflare,security,no,0.0,yes,yes,None,199
+www.usercentrics.com,https://www.usercentrics.com,reject,_cfuvid,.usercentrics.com,first,Cloudflare,security,yes,,yes,yes,None,114
+www.usercentrics.com,https://www.usercentrics.com,accept,taboola_session_id,.taboola.com,third,Taboola,advertising,yes,,yes,no,None,203
+www.usercentrics.com,https://www.usercentrics.com,accept,__cf_bm,.www.usercentrics.com,first,Cloudflare,security,no,0.0,yes,yes,None,199
+www.usercentrics.com,https://www.usercentrics.com,accept,__cf_bm,.usercentrics.com,first,Cloudflare,security,no,0.0,yes,yes,None,199
+www.usercentrics.com,https://www.usercentrics.com,accept,_ga,.usercentrics.com,first,Google Analytics,analytics,no,400.0,no,no,Lax,27
+www.usercentrics.com,https://www.usercentrics.com,accept,_gcl_au,.usercentrics.com,first,Google Ads,advertising,no,90.0,no,no,Lax,25
+www.usercentrics.com,https://www.usercentrics.com,accept,AMP_c140f66af7,.usercentrics.com,first,Amplitude,analytics,no,365.0,yes,no,Lax,132
+www.usercentrics.com,https://www.usercentrics.com,accept,FPID,.usercentrics.com,first,Google Analytics (server-side),analytics,no,400.0,yes,yes,Lax,71
+www.usercentrics.com,https://www.usercentrics.com,accept,FPLC,.usercentrics.com,first,Google Analytics (server-side),analytics,no,0.8,yes,no,Lax,140
+www.usercentrics.com,https://www.usercentrics.com,accept,uc_mktg,.usercentrics.com,first,,,no,31.0,yes,no,Strict,426
+www.usercentrics.com,https://www.usercentrics.com,accept,__cf_bm,.bzrcdn.openai.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.usercentrics.com,https://www.usercentrics.com,accept,_cfuvid,.bzrcdn.openai.com,third,Cloudflare,security,yes,,yes,yes,None,114
+www.usercentrics.com,https://www.usercentrics.com,accept,__obref,.usercentrics.com,first,,,no,365.0,yes,no,None,36
+www.usercentrics.com,https://www.usercentrics.com,accept,__cf_bm,.g2crowd.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.usercentrics.com,https://www.usercentrics.com,accept,bcookie,.linkedin.com,third,LinkedIn,advertising,no,365.0,yes,no,None,42
+www.usercentrics.com,https://www.usercentrics.com,accept,li_gc,.linkedin.com,third,LinkedIn,advertising,no,180.0,yes,no,None,72
+www.usercentrics.com,https://www.usercentrics.com,accept,lidc,.linkedin.com,third,LinkedIn,advertising,no,1.0,yes,no,None,108
+www.usercentrics.com,https://www.usercentrics.com,accept,__cf_bm,.linkedin.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.usercentrics.com,https://www.usercentrics.com,accept,dd_anonymous_id,.usercentrics.com,first,,,no,365.0,yes,no,Lax,36
+www.usercentrics.com,https://www.usercentrics.com,accept,IDE,.doubleclick.net,third,Google DoubleClick,advertising,no,390.0,yes,yes,None,64
+www.usercentrics.com,https://www.usercentrics.com,accept,_hjSessionUser_3357632,.usercentrics.com,first,Hotjar,session_replay,no,365.0,yes,no,None,116
+www.usercentrics.com,https://www.usercentrics.com,accept,_hjSession_3357632,.usercentrics.com,first,Hotjar,session_replay,no,0.0,yes,no,None,148
+www.usercentrics.com,https://www.usercentrics.com,accept,_fbp,.usercentrics.com,first,Meta Pixel,advertising,no,90.0,no,no,Lax,37
+www.usercentrics.com,https://www.usercentrics.com,accept,__cf_bm,.g2.com,third,Cloudflare,security,no,0.0,yes,yes,None,196
+www.usercentrics.com,https://www.usercentrics.com,accept,AMP_MKTG_93f159036e,.usercentrics.com,first,Amplitude,analytics,no,365.0,no,no,Lax,8
+www.usercentrics.com,https://www.usercentrics.com,accept,t_gid,.taboola.com,third,Taboola,advertising,no,365.0,yes,no,None,49
+www.usercentrics.com,https://www.usercentrics.com,accept,t_pt_gid,.taboola.com,third,Taboola,advertising,no,365.0,yes,no,None,49
+www.usercentrics.com,https://www.usercentrics.com,accept,_fuid,.usercentrics.com,first,,,no,400.0,no,no,Lax,48
+www.usercentrics.com,https://www.usercentrics.com,accept,__adroll,.d.adroll.com,third,,,no,395.0,yes,yes,None,45
+www.usercentrics.com,https://www.usercentrics.com,accept,receive-cookie-deprecation,.d.adroll.com,third,,,no,395.0,yes,yes,None,1
+www.usercentrics.com,https://www.usercentrics.com,accept,receive-cookie-deprecation,.adroll.com,third,,,no,395.0,yes,yes,None,1
+www.usercentrics.com,https://www.usercentrics.com,accept,__adroll_shared,.adroll.com,third,,,no,395.0,yes,yes,None,45
+www.usercentrics.com,https://www.usercentrics.com,accept,__adroll_fpc,.usercentrics.com,first,,,no,365.2,no,no,Lax,46
+www.usercentrics.com,https://www.usercentrics.com,accept,TapAd_TS,.tapad.com,third,,,no,60.0,yes,no,None,13
+www.usercentrics.com,https://www.usercentrics.com,accept,TapAd_DID,.tapad.com,third,,,no,60.0,yes,no,None,36
+www.usercentrics.com,https://www.usercentrics.com,accept,CMID,.casalemedia.com,third,,,no,365.0,yes,no,None,24
+www.usercentrics.com,https://www.usercentrics.com,accept,CMPS,.casalemedia.com,third,,,no,90.0,yes,no,None,4
+www.usercentrics.com,https://www.usercentrics.com,accept,CMPRO,.casalemedia.com,third,,,no,90.0,yes,no,None,4
+www.usercentrics.com,https://www.usercentrics.com,accept,SERVERID,.eyeota.net,third,,,no,0.0,yes,yes,None,8
+www.usercentrics.com,https://www.usercentrics.com,accept,TapAd_3WAY_SYNCS,.tapad.com,third,,,no,60.0,yes,no,None,0
+www.usercentrics.com,https://www.usercentrics.com,accept,KRTBCOOKIE_10,.pubmatic.com,third,,,no,90.0,yes,no,None,214
+www.usercentrics.com,https://www.usercentrics.com,accept,__cf_bm,.bzr.openai.com,third,Cloudflare,security,no,0.0,yes,yes,None,198
+www.usercentrics.com,https://www.usercentrics.com,accept,_cfuvid,.bzr.openai.com,third,Cloudflare,security,yes,,yes,yes,None,113
+www.usercentrics.com,https://www.usercentrics.com,accept,__ar_v4,.usercentrics.com,first,,,no,365.0,no,no,Lax,77
+www.usercentrics.com,https://www.usercentrics.com,accept,PugT,.pubmatic.com,third,,,no,30.0,yes,no,None,10
+www.usercentrics.com,https://www.usercentrics.com,accept,_ga_638WWFBXB6,.usercentrics.com,first,Google Analytics,analytics,no,400.0,no,no,Lax,53
+www.usercentrics.com,https://www.usercentrics.com,accept,_ga_2QB41H1S1Q,.usercentrics.com,first,Google Analytics,analytics,no,400.0,no,no,Lax,45
+www.usercentrics.com,https://www.usercentrics.com,accept,AMP_93f159036e,.usercentrics.com,first,Amplitude,analytics,no,365.0,no,no,Lax,344
+www.gov.uk,https://www.gov.uk,baseline,cookies_policy,www.gov.uk,first,GOV.UK banner,consent,no,365.0,yes,no,Lax,67
+www.gov.uk,https://www.gov.uk,reject,cookies_policy,www.gov.uk,first,GOV.UK banner,consent,no,365.0,yes,no,Lax,67
+www.gov.uk,https://www.gov.uk,reject,cookies_preferences_set,www.gov.uk,first,GOV.UK banner,consent,no,365.0,yes,no,Lax,4
+www.gov.uk,https://www.gov.uk,accept,cookies_policy,www.gov.uk,first,GOV.UK banner,consent,no,365.0,yes,no,Lax,64
+www.gov.uk,https://www.gov.uk,accept,cookies_preferences_set,www.gov.uk,first,GOV.UK banner,consent,no,365.0,yes,no,Lax,4
+www.gov.uk,https://www.gov.uk,accept,ABTest-BankHolidaysTest,www.gov.uk,first,,,no,1.0,yes,no,Lax,1
+www.gov.uk,https://www.gov.uk,accept,ABTest-SearchFreshnessBoost,www.gov.uk,first,,,no,1.0,yes,no,Lax,1
+www.gov.uk,https://www.gov.uk,accept,lux_uid,www.gov.uk,first,,,no,0.0,no,no,Lax,18
+www.gov.uk,https://www.gov.uk,accept,_ga,.www.gov.uk,first,Google Analytics,analytics,no,400.0,no,no,Lax,27
+www.gov.uk,https://www.gov.uk,accept,_ga_S5RQ7FTGVR,.www.gov.uk,first,Google Analytics,analytics,no,400.0,no,no,Lax,45
+www.bbc.co.uk,https://www.bbc.co.uk,baseline,ckns_mvt,.bbc.co.uk,first,,,no,365.0,yes,no,Lax,36
+www.bbc.co.uk,https://www.bbc.co.uk,baseline,__cf_bm,.tinypass.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.bbc.co.uk,https://www.bbc.co.uk,baseline,ckns_echo_device_id,.bbc.com,first,,,no,365.0,no,no,Lax,36
+www.bbc.co.uk,https://www.bbc.co.uk,baseline,ckns_mvt,.bbc.com,first,,,no,365.0,no,no,Lax,36
+www.bbc.co.uk,https://www.bbc.co.uk,baseline,ckns_policy,.bbc.com,first,,,no,365.0,no,no,Lax,3
+www.bbc.co.uk,https://www.bbc.co.uk,baseline,ckns_policy_exp,.bbc.com,first,,,no,365.0,no,no,Lax,13
+www.bbc.co.uk,https://www.bbc.co.uk,baseline,ckns_explicit,.bbc.com,first,,,no,365.0,no,no,Lax,1
+www.bbc.co.uk,https://www.bbc.co.uk,baseline,ckns_privacy,.bbc.com,first,,,no,365.0,no,no,Lax,8
+www.bbc.co.uk,https://www.bbc.co.uk,baseline,_pprv,.bbc.com,first,,,no,395.0,yes,no,Lax,402
+www.bbc.co.uk,https://www.bbc.co.uk,baseline,pa_vid,.bbc.com,first,Piano,analytics,no,395.0,yes,no,Lax,42
+www.bbc.co.uk,https://www.bbc.co.uk,baseline,_pcid,.bbc.com,first,Piano,analytics,no,395.0,yes,no,Lax,85
+www.bbc.co.uk,https://www.bbc.co.uk,baseline,_pctx,.bbc.com,first,Piano,analytics,no,395.0,yes,no,Lax,109
+www.bbc.co.uk,https://www.bbc.co.uk,baseline,_sp_su,.bbc.com,first,,,no,365.0,yes,no,None,5
+www.bbc.co.uk,https://www.bbc.co.uk,reject,ckns_mvt,.bbc.co.uk,first,,,no,365.0,yes,no,Lax,36
+www.bbc.co.uk,https://www.bbc.co.uk,reject,__cf_bm,.tinypass.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.bbc.co.uk,https://www.bbc.co.uk,reject,ckns_echo_device_id,.bbc.com,first,,,no,365.0,no,no,Lax,36
+www.bbc.co.uk,https://www.bbc.co.uk,reject,ckns_mvt,.bbc.com,first,,,no,365.0,no,no,Lax,36
+www.bbc.co.uk,https://www.bbc.co.uk,reject,ckns_policy,.bbc.com,first,,,no,365.0,no,no,Lax,3
+www.bbc.co.uk,https://www.bbc.co.uk,reject,ckns_policy_exp,.bbc.com,first,,,no,365.0,no,no,Lax,13
+www.bbc.co.uk,https://www.bbc.co.uk,reject,ckns_explicit,.bbc.com,first,,,no,365.0,no,no,Lax,1
+www.bbc.co.uk,https://www.bbc.co.uk,reject,ckns_privacy,.bbc.com,first,,,no,365.0,no,no,Lax,8
+www.bbc.co.uk,https://www.bbc.co.uk,reject,pa_vid,.bbc.com,first,Piano,analytics,no,395.0,yes,no,Lax,42
+www.bbc.co.uk,https://www.bbc.co.uk,reject,_sp_su,.bbc.com,first,,,no,365.0,yes,no,None,5
+www.bbc.co.uk,https://www.bbc.co.uk,reject,consentUUID,www.bbc.com,first,,,no,365.0,yes,no,None,39
+www.bbc.co.uk,https://www.bbc.co.uk,reject,_pcid,.bbc.com,first,Piano,analytics,no,395.0,yes,no,Lax,105
+www.bbc.co.uk,https://www.bbc.co.uk,reject,_pctx,.bbc.com,first,Piano,analytics,no,395.0,yes,no,Lax,133
+www.bbc.co.uk,https://www.bbc.co.uk,reject,_pprv,.bbc.com,first,,,no,395.0,yes,no,Lax,408
+www.bbc.co.uk,https://www.bbc.co.uk,reject,usnatUUID,.bbc.com,first,,,no,365.0,yes,no,None,36
+www.bbc.co.uk,https://www.bbc.co.uk,reject,__cf_bm,.piano.io,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.bbc.co.uk,https://www.bbc.co.uk,reject,__tbc,.bbc.com,first,Piano,analytics,no,400.0,no,no,Lax,96
+www.bbc.co.uk,https://www.bbc.co.uk,reject,xbc,.bbc.com,first,Piano,analytics,no,400.0,no,no,Lax,53
+www.bbc.co.uk,https://www.bbc.co.uk,reject,_pcus,.bbc.com,first,Piano,analytics,no,395.0,yes,no,Lax,564
+www.bbc.co.uk,https://www.bbc.co.uk,reject,cX_P,.bbc.com,first,Piano,analytics,no,395.0,yes,no,Lax,36
+www.bbc.co.uk,https://www.bbc.co.uk,reject,gckp,.cxense.com,third,,,no,365.0,yes,yes,None,42
+www.bbc.co.uk,https://www.bbc.co.uk,reject,cX_G,.bbc.com,first,Piano,analytics,no,395.0,yes,no,Lax,46
+www.bbc.co.uk,https://www.bbc.co.uk,reject,lux_uid,www.bbc.com,first,,,no,0.0,no,no,Lax,18
+www.bbc.co.uk,https://www.bbc.co.uk,reject,__eoi,.bbc.com,first,Google AdSense / Ad Manager,advertising,no,180.0,yes,no,None,77
+www.bbc.co.uk,https://www.bbc.co.uk,reject,ecos.dt,.www.bbc.com,first,,,yes,,no,no,Lax,13
+www.bbc.co.uk,https://www.bbc.co.uk,accept,ckns_mvt,.bbc.co.uk,first,,,no,365.0,yes,no,Lax,36
+www.bbc.co.uk,https://www.bbc.co.uk,accept,__cf_bm,.tinypass.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.bbc.co.uk,https://www.bbc.co.uk,accept,ckns_echo_device_id,.bbc.com,first,,,no,365.0,no,no,Lax,36
+www.bbc.co.uk,https://www.bbc.co.uk,accept,ckns_mvt,.bbc.com,first,,,no,365.0,no,no,Lax,36
+www.bbc.co.uk,https://www.bbc.co.uk,accept,ckns_policy_exp,.bbc.com,first,,,no,365.0,no,no,Lax,13
+www.bbc.co.uk,https://www.bbc.co.uk,accept,ckns_privacy,.bbc.com,first,,,no,365.0,no,no,Lax,8
+www.bbc.co.uk,https://www.bbc.co.uk,accept,pa_vid,.bbc.com,first,Piano,analytics,no,395.0,yes,no,Lax,42
+www.bbc.co.uk,https://www.bbc.co.uk,accept,_sp_su,.bbc.com,first,,,no,365.0,yes,no,None,5
+www.bbc.co.uk,https://www.bbc.co.uk,accept,consentUUID,www.bbc.com,first,,,no,365.0,yes,no,None,39
+www.bbc.co.uk,https://www.bbc.co.uk,accept,_pcid,.bbc.com,first,Piano,analytics,no,395.0,yes,no,Lax,105
+www.bbc.co.uk,https://www.bbc.co.uk,accept,_pctx,.bbc.com,first,Piano,analytics,no,395.0,yes,no,Lax,135
+www.bbc.co.uk,https://www.bbc.co.uk,accept,optimizelyEndUserId,.bbc.com,first,Optimizely,experimentation,no,180.0,no,no,Lax,35
+www.bbc.co.uk,https://www.bbc.co.uk,accept,usnatUUID,.bbc.com,first,,,no,365.0,yes,no,None,36
+www.bbc.co.uk,https://www.bbc.co.uk,accept,_cb,.bbc.com,first,,,no,395.0,yes,no,Lax,18
+www.bbc.co.uk,https://www.bbc.co.uk,accept,_cb_svref,.bbc.com,first,,,no,0.0,yes,no,Lax,30
+www.bbc.co.uk,https://www.bbc.co.uk,accept,__cf_bm,.piano.io,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.bbc.co.uk,https://www.bbc.co.uk,accept,cX_P,.bbc.com,first,Piano,analytics,no,395.0,yes,no,Lax,36
+www.bbc.co.uk,https://www.bbc.co.uk,accept,gckp,.cxense.com,third,,,no,365.0,yes,yes,None,42
+www.bbc.co.uk,https://www.bbc.co.uk,accept,cX_G,.bbc.com,first,Piano,analytics,no,395.0,yes,no,Lax,46
+www.bbc.co.uk,https://www.bbc.co.uk,accept,permutive-id,.bbc.com,first,,,no,182.0,yes,no,None,36
+www.bbc.co.uk,https://www.bbc.co.uk,accept,IDE,.doubleclick.net,third,Google DoubleClick,advertising,no,390.0,yes,yes,None,67
+www.bbc.co.uk,https://www.bbc.co.uk,accept,UID,.scorecardresearch.com,third,comScore,analytics,no,390.0,yes,no,None,33
+www.bbc.co.uk,https://www.bbc.co.uk,accept,XID,.scorecardresearch.com,third,comScore,analytics,no,390.0,yes,no,None,33
+www.bbc.co.uk,https://www.bbc.co.uk,accept,pxid,.e488cdb0-e7cb-4d91-9648-60d437d8e491.prmutv.co,third,,,no,90.0,yes,yes,None,36
+www.bbc.co.uk,https://www.bbc.co.uk,accept,lux_uid,www.bbc.com,first,,,no,0.0,no,no,Lax,18
+www.bbc.co.uk,https://www.bbc.co.uk,accept,__gads,.bbc.com,first,Google AdSense / Ad Manager,advertising,no,390.0,yes,no,None,83
+www.bbc.co.uk,https://www.bbc.co.uk,accept,__gpi,.bbc.com,first,Google AdSense / Ad Manager,advertising,no,390.0,yes,no,None,84
+www.bbc.co.uk,https://www.bbc.co.uk,accept,__eoi,.bbc.com,first,Google AdSense / Ad Manager,advertising,no,180.0,yes,no,None,77
+www.bbc.co.uk,https://www.bbc.co.uk,accept,CMPS,.casalemedia.com,third,,,no,90.0,yes,no,None,3
+www.bbc.co.uk,https://www.bbc.co.uk,accept,XANDR_PANID,.adnxs.com,third,Xandr (AppNexus),advertising,no,90.0,yes,no,None,108
+www.bbc.co.uk,https://www.bbc.co.uk,accept,uuid2,.adnxs.com,third,Xandr (AppNexus),advertising,no,90.0,yes,yes,None,19
+www.bbc.co.uk,https://www.bbc.co.uk,accept,CMID,.casalemedia.com,third,,,no,365.0,yes,no,None,24
+www.bbc.co.uk,https://www.bbc.co.uk,accept,CMPRO,.casalemedia.com,third,,,no,90.0,yes,no,None,4
+www.bbc.co.uk,https://www.bbc.co.uk,accept,anj,.adnxs.com,third,Xandr (AppNexus),advertising,no,90.0,yes,yes,None,110
+www.bbc.co.uk,https://www.bbc.co.uk,accept,ckns_explicit,.bbc.com,first,,,no,365.0,no,no,Lax,1
+www.bbc.co.uk,https://www.bbc.co.uk,accept,ckns_policy,.bbc.com,first,,,no,365.0,no,no,Lax,3
+www.bbc.co.uk,https://www.bbc.co.uk,accept,_pprv,.bbc.com,first,,,no,395.0,yes,no,Lax,252
+www.bbc.co.uk,https://www.bbc.co.uk,accept,optimizelySession,.bbc.com,first,Optimizely,experimentation,no,180.0,no,no,Lax,13
+www.bbc.co.uk,https://www.bbc.co.uk,accept,__tbc,.bbc.com,first,Piano,analytics,no,400.0,no,no,Lax,96
+www.bbc.co.uk,https://www.bbc.co.uk,accept,__pat,.bbc.com,first,Piano,analytics,no,30.0,no,no,Lax,1
+www.bbc.co.uk,https://www.bbc.co.uk,accept,__pvi,.bbc.com,first,Piano,analytics,no,1.0,no,no,Lax,94
+www.bbc.co.uk,https://www.bbc.co.uk,accept,xbc,.bbc.com,first,Piano,analytics,no,400.0,no,no,Lax,53
+www.bbc.co.uk,https://www.bbc.co.uk,accept,_pcus,.bbc.com,first,Piano,analytics,no,395.0,yes,no,Lax,536
+www.bbc.co.uk,https://www.bbc.co.uk,accept,https://www.bbc.com_oeu1797312984634r0.5048136415550013$$27302320011$$session_state,a4621041136.cdn.optimizely.com,third,,,no,180.0,yes,no,None,89
+www.bbc.co.uk,https://www.bbc.co.uk,accept,_chartbeat2,.bbc.com,first,,,no,395.0,yes,no,Lax,60
+www.bbc.co.uk,https://www.bbc.co.uk,accept,tt_viewer,.teads.tv,third,,,no,364.0,yes,no,None,36
+www.bbc.co.uk,https://www.bbc.co.uk,accept,tluid,.3lift.com,third,,,no,90.0,yes,yes,None,21
+www.bbc.co.uk,https://www.bbc.co.uk,accept,receive-cookie-deprecation,.rubiconproject.com,third,,,no,90.0,yes,yes,None,1
+www.bbc.co.uk,https://www.bbc.co.uk,accept,C,.adform.net,third,,,no,31.0,yes,no,None,1
+www.bbc.co.uk,https://www.bbc.co.uk,accept,tuuid,.bidswitch.net,third,,,no,365.0,yes,no,None,36
+www.bbc.co.uk,https://www.bbc.co.uk,accept,c,.bidswitch.net,third,,,no,365.0,yes,no,None,10
+www.bbc.co.uk,https://www.bbc.co.uk,accept,tuuid_lu,.bidswitch.net,third,,,no,365.0,yes,no,None,10
+www.bbc.co.uk,https://www.bbc.co.uk,accept,uid,.adform.net,third,,,no,60.0,yes,no,None,19
+www.bbc.co.uk,https://www.bbc.co.uk,accept,google_push,.bidswitch.net,third,,,no,0.0,yes,no,None,156
+www.bbc.co.uk,https://www.bbc.co.uk,accept,i,.openx.net,third,,,no,365.0,yes,no,None,47
+www.bbc.co.uk,https://www.bbc.co.uk,accept,ecos.dt,.www.bbc.com,first,,,yes,,no,no,Lax,13
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,baseline,__uzma,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,36
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,baseline,__uzmb,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,10
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,baseline,__uzme,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,4
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,baseline,__uzmc,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,12
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,baseline,__uzmd,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,10
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,baseline,__uzmf,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,80
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,baseline,uzmx,.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,80
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,baseline,__ssds,.www.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,1
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,reject,__uzma,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,36
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,reject,__uzmb,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,10
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,reject,__uzme,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,4
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,reject,__ssds,.www.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,1
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,reject,cookiePreferences,.nationaltrust.org.uk,first,,,no,365.0,no,no,Lax,103
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,reject,__uzmc,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,12
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,reject,__uzmd,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,10
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,reject,__uzmf,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,84
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,reject,uzmx,.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,84
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,reject,__ssuzjsr0,www.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,9
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,reject,__uzmaj0,www.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,36
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,reject,__uzmbj0,www.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,10
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,reject,__uzmcj0,www.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,12
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,reject,__uzmdj0,www.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,10
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,reject,__uzmlj0,www.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,44
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,reject,__uzmfj0,www.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,80
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,reject,uzmxj,.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,80
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__uzma,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,36
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__uzmb,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,10
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__uzme,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,4
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__ssds,.www.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,1
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,cookiePreferences,.nationaltrust.org.uk,first,,,no,365.0,no,no,Lax,99
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,at_check,.nationaltrust.org.uk,first,Adobe Target,experimentation,yes,,no,no,Lax,4
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,demdex,.demdex.net,third,Adobe Audience Manager,advertising,no,180.0,yes,no,None,38
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,_evga_6edc,.nationaltrust.org.uk,first,,,no,400.0,yes,no,Lax,35
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,_sfid_59a1,.nationaltrust.org.uk,first,,,no,400.0,yes,no,Lax,297
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,AMCVS_232334B8527856F80A490D44%40AdobeOrg,.nationaltrust.org.uk,first,Adobe Analytics,analytics,yes,,no,no,Lax,1
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,s_ecid,.nationaltrust.org.uk,first,Adobe Analytics,analytics,no,400.0,no,no,Lax,46
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,_gcl_au,.nationaltrust.org.uk,first,Google Ads,advertising,no,90.0,no,no,Lax,25
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,AMCV_232334B8527856F80A490D44%40AdobeOrg,.nationaltrust.org.uk,first,Adobe Analytics,analytics,no,400.0,no,no,Lax,240
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,MUID,.bing.com,third,Microsoft (set by Clarity and by Advertising),advertising,no,390.0,yes,no,None,32
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,mboxEdgeCluster,.nationaltrust.org.uk,first,Adobe Target,experimentation,no,0.0,no,no,Lax,2
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__adal_ses,.nationaltrust.org.uk,first,,,no,0.0,no,no,Lax,1
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__adal_ca,.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,101
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__adal_cw,.nationaltrust.org.uk,first,,,no,7.0,no,no,Lax,13
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,IDE,.doubleclick.net,third,Google DoubleClick,advertising,no,390.0,yes,yes,None,64
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,ad-id,.amazon-adsystem.com,third,Amazon Ads,advertising,no,198.0,yes,yes,None,23
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,ad-privacy,.amazon-adsystem.com,third,Amazon Ads,advertising,no,400.0,yes,yes,None,1
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,_pin_unauth,.nationaltrust.org.uk,first,Pinterest,advertising,no,365.0,no,no,Lax,70
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,_fbp,.nationaltrust.org.uk,first,Meta Pixel,advertising,no,90.0,no,no,Lax,37
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,s_evpthpg,.nationaltrust.org.uk,first,Adobe Analytics,analytics,yes,,no,no,Lax,8
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,s_ppn,.nationaltrust.org.uk,first,Adobe Analytics,analytics,no,0.0,no,no,Lax,8
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,s_cc,.nationaltrust.org.uk,first,Adobe Analytics,analytics,yes,,yes,no,Lax,4
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,_cs_c,.nationaltrust.org.uk,first,Contentsquare,session_replay,no,395.4,no,no,Lax,1
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__uzmc,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,12
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__uzmd,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,10
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__uzmf,www.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,84
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,uzmx,.nationaltrust.org.uk,first,,,no,182.0,no,yes,Lax,84
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,mbox,.nationaltrust.org.uk,first,Adobe Target,experimentation,no,400.0,no,no,Lax,103
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,AWSALBTGCORS,nationaltrustorguk.germany-2.evergage.com,third,,,no,7.0,yes,no,None,180
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__adal_id,.nationaltrust.org.uk,first,,,no,400.0,no,no,Lax,108
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__ssuzjsr0,www.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,9
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__uzmaj0,www.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,36
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__uzmbj0,www.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,10
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__uzmcj0,www.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,12
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__uzmdj0,www.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,10
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__uzmlj0,www.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,44
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,__uzmfj0,www.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,80
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,uzmxj,.nationaltrust.org.uk,first,,,no,180.0,no,no,Lax,80
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,amzn_consent,www.nationaltrust.org.uk,first,,,no,28.0,yes,no,Strict,242
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,_rdt_uuid,.nationaltrust.org.uk,first,Reddit,advertising,no,90.0,yes,no,Strict,50
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,_uetsid,.nationaltrust.org.uk,first,Microsoft Advertising,advertising,no,1.0,no,no,Lax,32
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,_uetvid,.nationaltrust.org.uk,first,Microsoft Advertising,advertising,no,390.0,no,no,Lax,32
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,_cs_id,.nationaltrust.org.uk,first,Contentsquare,session_replay,no,395.4,no,no,Lax,91
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,_cs_s,.nationaltrust.org.uk,first,Contentsquare,session_replay,no,0.0,no,no,Lax,21
+www.nationaltrust.org.uk,https://www.nationaltrust.org.uk,accept,timing_loadEventEnd,.nationaltrust.org.uk,first,,,yes,,no,no,Lax,3
+www.theguardian.com,https://www.theguardian.com/uk,baseline,gu_client_ab_tests,.theguardian.com,first,,,no,30.0,yes,no,Lax,104
+www.theguardian.com,https://www.theguardian.com/uk,baseline,gu_v3_mvt_id,.theguardian.com,first,,,no,90.0,yes,no,Lax,3
+www.theguardian.com,https://www.theguardian.com/uk,baseline,GU_mvt_id,.theguardian.com,first,,,no,90.0,yes,no,Lax,6
+www.theguardian.com,https://www.theguardian.com/uk,baseline,GU_geo_country,www.theguardian.com,first,,,yes,,yes,no,Lax,2
+www.theguardian.com,https://www.theguardian.com/uk,baseline,bwid,.theguardian.com,first,,,no,365.0,yes,no,None,31
+www.theguardian.com,https://www.theguardian.com/uk,baseline,bwid_withoutSameSiteForIncompatibleClients,.theguardian.com,first,,,no,365.0,yes,yes,Lax,31
+www.theguardian.com,https://www.theguardian.com/uk,baseline,consentUUID,.theguardian.com,first,,,no,365.0,yes,no,None,36
+www.theguardian.com,https://www.theguardian.com/uk,reject,gu_client_ab_tests,.theguardian.com,first,,,no,30.0,yes,no,Lax,62
+www.theguardian.com,https://www.theguardian.com/uk,reject,gu_v3_mvt_id,.theguardian.com,first,,,no,90.0,yes,no,Lax,3
+www.theguardian.com,https://www.theguardian.com/uk,reject,GU_mvt_id,.theguardian.com,first,,,no,90.0,yes,no,Lax,6
+www.theguardian.com,https://www.theguardian.com/uk,reject,GU_geo_country,www.theguardian.com,first,,,yes,,yes,no,Lax,2
+www.theguardian.com,https://www.theguardian.com/uk,reject,bwid,.theguardian.com,first,,,no,365.0,yes,no,None,31
+www.theguardian.com,https://www.theguardian.com/uk,reject,bwid_withoutSameSiteForIncompatibleClients,.theguardian.com,first,,,no,365.0,yes,yes,Lax,31
+www.theguardian.com,https://www.theguardian.com/uk,reject,consentUUID,.theguardian.com,first,,,no,365.0,yes,no,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,gu_client_ab_tests,.theguardian.com,first,,,no,30.0,yes,no,Lax,27
+www.theguardian.com,https://www.theguardian.com/uk,accept,gu_v3_mvt_id,.theguardian.com,first,,,no,90.0,yes,no,Lax,3
+www.theguardian.com,https://www.theguardian.com/uk,accept,GU_mvt_id,.theguardian.com,first,,,no,90.0,yes,no,Lax,6
+www.theguardian.com,https://www.theguardian.com/uk,accept,GU_geo_country,www.theguardian.com,first,,,yes,,yes,no,Lax,2
+www.theguardian.com,https://www.theguardian.com/uk,accept,bwid,.theguardian.com,first,,,no,365.0,yes,no,None,31
+www.theguardian.com,https://www.theguardian.com/uk,accept,bwid_withoutSameSiteForIncompatibleClients,.theguardian.com,first,,,no,365.0,yes,yes,Lax,31
+www.theguardian.com,https://www.theguardian.com/uk,accept,consentUUID,.theguardian.com,first,,,no,365.0,yes,no,None,39
+www.theguardian.com,https://www.theguardian.com/uk,accept,consentDate,.theguardian.com,first,,,no,365.0,yes,no,None,24
+www.theguardian.com,https://www.theguardian.com/uk,accept,_pubcid,.theguardian.com,first,,,no,365.0,no,no,Lax,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,_pubcid_cst,.theguardian.com,first,,,no,365.0,no,no,Lax,12
+www.theguardian.com,https://www.theguardian.com/uk,accept,_scor_uid,.theguardian.com,first,comScore,analytics,no,390.0,yes,no,None,32
+www.theguardian.com,https://www.theguardian.com/uk,accept,UID,.scorecardresearch.com,third,comScore,analytics,no,390.0,yes,no,None,33
+www.theguardian.com,https://www.theguardian.com/uk,accept,XID,.scorecardresearch.com,third,comScore,analytics,no,390.0,yes,no,None,33
+www.theguardian.com,https://www.theguardian.com/uk,accept,IQver,.intentiq.com,third,,,no,400.0,yes,no,None,3
+www.theguardian.com,https://www.theguardian.com/uk,accept,intentIQ,.intentiq.com,third,,,no,400.0,yes,no,None,10
+www.theguardian.com,https://www.theguardian.com/uk,accept,intentIQCDate,.intentiq.com,third,,,no,400.0,yes,no,None,13
+www.theguardian.com,https://www.theguardian.com/uk,accept,IQMID,.intentiq.com,third,,,no,30.0,yes,no,None,23
+www.theguardian.com,https://www.theguardian.com/uk,accept,permutive-id,.theguardian.com,first,,,no,182.0,yes,no,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,IDE,.doubleclick.net,third,Google DoubleClick,advertising,no,390.0,yes,yes,None,67
+www.theguardian.com,https://www.theguardian.com/uk,accept,pxid,.d6691a17-6fdb-4d26-85d6-b3dd27f55f08.prmutv.co,third,,,no,90.0,yes,yes,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,gid_CAESENzryolnwUhFofjU8Am9CUI,.ctnsnet.com,third,,,no,365.0,yes,no,None,1
+www.theguardian.com,https://www.theguardian.com/uk,accept,A3,.yahoo.com,third,,,no,365.2,yes,yes,None,94
+www.theguardian.com,https://www.theguardian.com/uk,accept,g,.creativecdn.com,third,,,no,365.0,yes,no,None,34
+www.theguardian.com,https://www.theguardian.com/uk,accept,ts,.creativecdn.com,third,,,no,365.0,yes,no,None,10
+www.theguardian.com,https://www.theguardian.com/uk,accept,suid,.simpli.fi,third,,,no,366.0,yes,no,None,32
+www.theguardian.com,https://www.theguardian.com/uk,accept,tuuid,.bidswitch.net,third,,,no,365.0,yes,no,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,c,.bidswitch.net,third,,,no,365.0,yes,no,None,10
+www.theguardian.com,https://www.theguardian.com/uk,accept,tuuid_lu,.bidswitch.net,third,,,no,365.0,yes,no,None,10
+www.theguardian.com,https://www.theguardian.com/uk,accept,connectId,.theguardian.com,first,,,no,365.0,yes,no,None,68
+www.theguardian.com,https://www.theguardian.com/uk,accept,TDID,.adsrvr.org,third,,,no,365.0,yes,no,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,C,.adform.net,third,,,no,31.0,yes,no,None,1
+www.theguardian.com,https://www.theguardian.com/uk,accept,tuuid,.360yield.com,third,,,no,90.0,yes,yes,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,receive-cookie-deprecation,.rubiconproject.com,third,,,no,90.0,yes,yes,None,1
+www.theguardian.com,https://www.theguardian.com/uk,accept,KADUSERCOOKIE,.pubmatic.com,third,,,no,365.0,yes,no,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,uid,.criteo.com,third,Criteo,advertising,no,390.0,yes,no,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,uid,.adform.net,third,,,no,60.0,yes,no,None,19
+www.theguardian.com,https://www.theguardian.com/uk,accept,_cc_dc,.crwdcntrl.net,third,,,no,270.0,yes,no,None,1
+www.theguardian.com,https://www.theguardian.com/uk,accept,_cc_id,.crwdcntrl.net,third,,,no,270.0,yes,no,None,32
+www.theguardian.com,https://www.theguardian.com/uk,accept,_cc_id,.theguardian.com,first,,,no,270.0,no,no,Lax,32
+www.theguardian.com,https://www.theguardian.com/uk,accept,panoramaId_expiry,.theguardian.com,first,,,no,1.0,no,no,Lax,13
+www.theguardian.com,https://www.theguardian.com/uk,accept,ljt_reader,.lijit.com,third,,,no,365.0,yes,no,None,24
+www.theguardian.com,https://www.theguardian.com/uk,accept,tluid,.3lift.com,third,,,no,90.0,yes,no,None,22
+www.theguardian.com,https://www.theguardian.com/uk,accept,ruds,.rfihub.com,third,,,yes,,yes,no,None,76
+www.theguardian.com,https://www.theguardian.com/uk,accept,euds,.rfihub.com,third,,,yes,,yes,no,None,67
+www.theguardian.com,https://www.theguardian.com/uk,accept,rud,.rfihub.com,third,,,no,390.0,yes,no,None,76
+www.theguardian.com,https://www.theguardian.com/uk,accept,pid,.smartadserver.com,third,,,no,90.0,yes,no,None,19
+www.theguardian.com,https://www.theguardian.com/uk,accept,visitor-id,.media.net,third,,,no,120.0,yes,no,None,22
+www.theguardian.com,https://www.theguardian.com/uk,accept,data-g,.media.net,third,,,no,14.0,yes,no,None,30
+www.theguardian.com,https://www.theguardian.com/uk,accept,OAU,.opera.com,third,,,no,365.0,yes,no,None,35
+www.theguardian.com,https://www.theguardian.com/uk,accept,XANDR_PANID,.adnxs.com,third,Xandr (AppNexus),advertising,no,90.0,yes,no,None,108
+www.theguardian.com,https://www.theguardian.com/uk,accept,uuid2,.adnxs.com,third,Xandr (AppNexus),advertising,no,90.0,yes,yes,None,19
+www.theguardian.com,https://www.theguardian.com/uk,accept,_rxuuid,.targeting.unrulymedia.com,third,,,no,365.0,yes,yes,None,71
+www.theguardian.com,https://www.theguardian.com/uk,accept,viewer_token,.csync.loopme.me,third,,,no,90.0,yes,yes,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,st_uid,.seedtag.com,third,,,no,360.0,yes,no,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,st_usi,.seedtag.com,third,,,yes,,yes,no,None,1
+www.theguardian.com,https://www.theguardian.com/uk,accept,tt_viewer,.teads.tv,third,,,no,364.0,yes,no,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,khaos,.rubiconproject.com,third,,,no,365.0,yes,no,None,16
+www.theguardian.com,https://www.theguardian.com/uk,accept,ad-id,.amazon-adsystem.com,third,Amazon Ads,advertising,no,198.0,yes,yes,None,23
+www.theguardian.com,https://www.theguardian.com/uk,accept,ad-privacy,.amazon-adsystem.com,third,Amazon Ads,advertising,no,400.0,yes,yes,None,1
+www.theguardian.com,https://www.theguardian.com/uk,accept,id5,.id5-sync.com,third,,,no,90.0,yes,no,None,52
+www.theguardian.com,https://www.theguardian.com/uk,accept,khaos_p,.rubiconproject.com,third,,,no,365.0,yes,no,None,16
+www.theguardian.com,https://www.theguardian.com/uk,accept,OTP,.onetag-sys.com,third,,,no,395.4,yes,no,None,43
+www.theguardian.com,https://www.theguardian.com/uk,accept,i,.openx.net,third,,,no,365.0,yes,no,None,47
+www.theguardian.com,https://www.theguardian.com/uk,accept,CMID,.casalemedia.com,third,,,no,365.0,yes,no,None,24
+www.theguardian.com,https://www.theguardian.com/uk,accept,CMPS,.casalemedia.com,third,,,no,90.0,yes,no,None,4
+www.theguardian.com,https://www.theguardian.com/uk,accept,CMPRO,.casalemedia.com,third,,,no,90.0,yes,no,None,4
+www.theguardian.com,https://www.theguardian.com/uk,accept,pd,.openx.net,third,,,no,15.0,yes,no,None,24
+www.theguardian.com,https://www.theguardian.com/uk,accept,vst,.gumgum.com,third,,,no,365.0,yes,no,None,38
+www.theguardian.com,https://www.theguardian.com/uk,accept,b,.blismedia.com,third,,,no,365.0,yes,no,None,55
+www.theguardian.com,https://www.theguardian.com/uk,accept,st_cs,.seedtag.com,third,,,no,360.0,yes,no,None,216
+www.theguardian.com,https://www.theguardian.com/uk,accept,VP,.contextweb.com,third,,,no,360.0,yes,no,None,17
+www.theguardian.com,https://www.theguardian.com/uk,accept,pb_rtb_ev_part,.contextweb.com,third,,,no,365.0,yes,no,None,14
+www.theguardian.com,https://www.theguardian.com/uk,accept,__gads,.theguardian.com,first,Google AdSense / Ad Manager,advertising,no,390.0,yes,no,None,83
+www.theguardian.com,https://www.theguardian.com/uk,accept,__gpi,.theguardian.com,first,Google AdSense / Ad Manager,advertising,no,390.0,yes,no,None,84
+www.theguardian.com,https://www.theguardian.com/uk,accept,__eoi,.theguardian.com,first,Google AdSense / Ad Manager,advertising,no,180.0,yes,no,None,77
+www.theguardian.com,https://www.theguardian.com/uk,accept,bitoIsSecure,.bidr.io,third,,,no,394.8,yes,no,None,2
+www.theguardian.com,https://www.theguardian.com/uk,accept,everest_g_v2,.everesttech.net,third,,,no,365.0,yes,no,None,27
+www.theguardian.com,https://www.theguardian.com/uk,accept,bito,.bidr.io,third,,,no,394.8,yes,no,None,22
+www.theguardian.com,https://www.theguardian.com/uk,accept,mc,.quantserve.com,third,Quantcast,advertising,no,395.0,yes,no,None,26
+www.theguardian.com,https://www.theguardian.com/uk,accept,sa-user-id,sync.srv.stackadapt.com,third,,,no,365.0,yes,no,None,86
+www.theguardian.com,https://www.theguardian.com/uk,accept,sa-user-id,.srv.stackadapt.com,third,,,no,365.0,yes,no,None,86
+www.theguardian.com,https://www.theguardian.com/uk,accept,sa-user-id-v2,sync.srv.stackadapt.com,third,,,no,365.0,yes,no,None,81
+www.theguardian.com,https://www.theguardian.com/uk,accept,sa-user-id-v2,.srv.stackadapt.com,third,,,no,365.0,yes,no,None,81
+www.theguardian.com,https://www.theguardian.com/uk,accept,sa-user-id-v4,sync.srv.stackadapt.com,third,,,no,365.0,yes,no,None,114
+www.theguardian.com,https://www.theguardian.com/uk,accept,sa-user-id-v4,.srv.stackadapt.com,third,,,no,365.0,yes,no,None,114
+www.theguardian.com,https://www.theguardian.com/uk,accept,CDIUSER,.deepintent.com,third,,,no,400.0,yes,no,None,24
+www.theguardian.com,https://www.theguardian.com/uk,accept,demdex,.demdex.net,third,Adobe Audience Manager,advertising,no,180.0,yes,no,None,38
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_80,.pubmatic.com,third,,,no,90.0,yes,no,None,29
+www.theguardian.com,https://www.theguardian.com/uk,accept,uid,.turn.com,third,,,no,180.0,yes,no,None,19
+www.theguardian.com,https://www.theguardian.com/uk,accept,cu,.ipredictive.com,third,,,no,365.0,yes,no,None,50
+www.theguardian.com,https://www.theguardian.com/uk,accept,dpm,.dpm.demdex.net,third,,,no,180.0,yes,no,None,38
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_377,.pubmatic.com,third,,,no,90.0,yes,no,None,38
+www.theguardian.com,https://www.theguardian.com/uk,accept,xeadiu,.pmbmonetize.live,third,,,no,7.0,yes,yes,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,s-249,.pmbmonetize.live,third,,,no,7.0,yes,yes,None,13
+www.theguardian.com,https://www.theguardian.com/uk,accept,APC,.doubleclick.net,third,,,no,180.0,yes,no,None,54
+www.theguardian.com,https://www.theguardian.com/uk,accept,_sv3_7,.a-mo.net,third,,,no,1.0,yes,yes,None,1
+www.theguardian.com,https://www.theguardian.com/uk,accept,p_sv3_7,.a-mo.net,third,,,no,1.0,yes,yes,None,1
+www.theguardian.com,https://www.theguardian.com/uk,accept,amuid2,.a-mo.net,third,,,no,365.0,yes,yes,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,sd_amuid2,.sync.a-mo.net,third,,,no,365.0,yes,yes,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,pamuid2,.a-mo.net,third,,,no,365.0,yes,yes,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,psd_amuid2,.sync.a-mo.net,third,,,no,365.0,yes,yes,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,_Amc_b,sync.a-mo.net,third,,,no,0.0,yes,no,None,3
+www.theguardian.com,https://www.theguardian.com/uk,accept,p_Amc_b,sync.a-mo.net,third,,,no,0.0,yes,no,None,3
+www.theguardian.com,https://www.theguardian.com/uk,accept,_Amc_s,sync.a-mo.net,third,,,no,0.0,yes,no,None,854
+www.theguardian.com,https://www.theguardian.com/uk,accept,_Amc_t,sync.a-mo.net,third,,,no,0.0,yes,no,None,2
+www.theguardian.com,https://www.theguardian.com/uk,accept,p_Amc_s,sync.a-mo.net,third,,,no,0.0,yes,no,None,854
+www.theguardian.com,https://www.theguardian.com/uk,accept,p_Amc_t,sync.a-mo.net,third,,,no,0.0,yes,no,None,2
+www.theguardian.com,https://www.theguardian.com/uk,accept,bcookie,.linkedin.com,third,LinkedIn,advertising,no,365.0,yes,no,None,42
+www.theguardian.com,https://www.theguardian.com/uk,accept,li_gc,.linkedin.com,third,LinkedIn,advertising,no,180.0,yes,no,None,72
+www.theguardian.com,https://www.theguardian.com/uk,accept,lidc,.linkedin.com,third,LinkedIn,advertising,no,1.0,yes,no,None,108
+www.theguardian.com,https://www.theguardian.com/uk,accept,__cf_bm,.linkedin.com,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.theguardian.com,https://www.theguardian.com/uk,accept,flashtalkingad1,.flashtalking.com,third,,,no,395.4,yes,no,None,21
+www.theguardian.com,https://www.theguardian.com/uk,accept,3pi,.id5-sync.com,third,,,no,90.0,yes,yes,None,276
+www.theguardian.com,https://www.theguardian.com/uk,accept,_lr_sampling_rate,www.theguardian.com,first,,,no,7.0,no,no,Lax,3
+www.theguardian.com,https://www.theguardian.com/uk,accept,ozone_uid,.the-ozone-project.com,third,,,no,90.0,yes,no,None,27
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_391,.pubmatic.com,third,,,no,30.0,yes,no,None,21
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_452,.pubmatic.com,third,,,no,90.0,yes,no,None,46
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_632,.pubmatic.com,third,,,no,30.0,yes,no,None,45
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_153,.pubmatic.com,third,,,no,90.0,yes,no,None,42
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_1323,.pubmatic.com,third,,,no,60.0,yes,no,None,37
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_32,.pubmatic.com,third,,,no,90.0,yes,no,None,50
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_860,.pubmatic.com,third,,,no,90.0,yes,no,None,66
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_57,.pubmatic.com,third,,,no,90.0,yes,no,None,21
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_1469,.pubmatic.com,third,,,no,90.0,yes,no,None,38
+www.theguardian.com,https://www.theguardian.com/uk,accept,cid,.ctnsnet.com,third,,,no,365.0,yes,no,None,32
+www.theguardian.com,https://www.theguardian.com/uk,accept,rlas3,.rlcdn.com,third,,,no,365.0,yes,no,None,44
+www.theguardian.com,https://www.theguardian.com/uk,accept,pxrc,.rlcdn.com,third,,,no,60.0,yes,no,None,32
+www.theguardian.com,https://www.theguardian.com/uk,accept,ktcid,.kargo.com,third,,,no,365.0,yes,yes,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,admtr,.admanmedia.com,third,,,no,7.0,yes,yes,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,ac_r,.admanmedia.com,third,,,no,7.0,yes,yes,None,19
+www.theguardian.com,https://www.theguardian.com/uk,accept,DPSync4,.pubmatic.com,third,,,no,90.0,yes,no,None,70
+www.theguardian.com,https://www.theguardian.com/uk,accept,csync,.smartadserver.com,third,,,no,30.0,yes,no,None,26
+www.theguardian.com,https://www.theguardian.com/uk,accept,__mguid_,.mediagotechnology.com,third,,,no,365.0,yes,no,None,32
+www.theguardian.com,https://www.theguardian.com/uk,accept,zuuid,.sportradarserving.com,third,,,no,364.0,yes,no,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,c,.sportradarserving.com,third,,,no,364.0,yes,no,None,10
+www.theguardian.com,https://www.theguardian.com/uk,accept,zuuid_lu,.sportradarserving.com,third,,,no,364.0,yes,no,None,10
+www.theguardian.com,https://www.theguardian.com/uk,accept,zuuid_k,.sportradarserving.com,third,,,no,364.0,yes,no,None,1
+www.theguardian.com,https://www.theguardian.com/uk,accept,zuuid_k_lu,.sportradarserving.com,third,,,no,364.0,yes,no,None,10
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_699,.pubmatic.com,third,,,no,90.0,yes,no,None,24
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_1253,.pubmatic.com,third,,,no,90.0,yes,no,None,38
+www.theguardian.com,https://www.theguardian.com/uk,accept,ssi,.sitescout.com,third,,,no,365.0,yes,no,None,50
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_22,.pubmatic.com,third,,,no,30.0,yes,no,None,21
+www.theguardian.com,https://www.theguardian.com/uk,accept,browser_id,.rqtrk.eu,third,,,no,7.0,yes,no,None,38
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_188,.pubmatic.com,third,,,no,90.0,yes,no,None,52
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_466,.pubmatic.com,third,,,no,90.0,yes,no,None,38
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_740,.pubmatic.com,third,,,no,90.0,yes,no,None,27
+www.theguardian.com,https://www.theguardian.com/uk,accept,ADGRX_UID,.adgrx.com,third,,,no,395.0,yes,yes,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,tuuid,.company-target.com,third,,,no,396.0,yes,yes,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,tuuid_lu,.company-target.com,third,,,no,396.0,yes,yes,None,15
+www.theguardian.com,https://www.theguardian.com/uk,accept,ADGRX_CM_PUBMATIC_BRIDGED,.adgrx.com,third,,,no,1.0,yes,yes,None,1
+www.theguardian.com,https://www.theguardian.com/uk,accept,KRTBCOOKIE_1571,.pubmatic.com,third,,,no,30.0,yes,no,None,38
+www.theguardian.com,https://www.theguardian.com/uk,accept,PugT,.pubmatic.com,third,,,no,30.0,yes,no,None,10
+www.theguardian.com,https://www.theguardian.com/uk,accept,ANON_ID,.tribalfusion.com,third,,,no,90.0,yes,no,None,41
+www.theguardian.com,https://www.theguardian.com/uk,accept,OAU,.rtbscale.com,third,,,no,365.0,yes,no,None,35
+www.theguardian.com,https://www.theguardian.com/uk,accept,CDIPARTNERS,.deepintent.com,third,,,no,400.0,yes,no,None,59
+www.theguardian.com,https://www.theguardian.com/uk,accept,SyncRTB4,.pubmatic.com,third,,,no,90.0,yes,no,None,221
+www.theguardian.com,https://www.theguardian.com/uk,accept,__cf_bm,.loudecho.ai,third,Cloudflare,security,no,0.0,yes,yes,None,199
+www.theguardian.com,https://www.theguardian.com/uk,accept,_rxuuid,.1rx.io,third,,,no,365.0,yes,yes,None,94
+www.theguardian.com,https://www.theguardian.com/uk,accept,chkChromeAb67Sec,.pubmatic.com,third,,,no,90.0,yes,no,None,1
+www.theguardian.com,https://www.theguardian.com/uk,accept,pubsyncexp,.ads.pubmatic.com,third,,,no,1.0,yes,no,None,13
+www.theguardian.com,https://www.theguardian.com/uk,accept,SPugT,.pubmatic.com,third,,,no,30.0,yes,no,None,10
+www.theguardian.com,https://www.theguardian.com/uk,accept,tuuid_lu,.360yield.com,third,,,no,90.0,yes,yes,None,10
+www.theguardian.com,https://www.theguardian.com/uk,accept,IDSYNC,.analytics.yahoo.com,third,,,no,365.0,yes,no,None,61
+www.theguardian.com,https://www.theguardian.com/uk,accept,DotomiTest,.dotomi.com,third,,,no,0.0,yes,no,None,19
+www.theguardian.com,https://www.theguardian.com/uk,accept,SCM,.smaato.net,third,,,no,21.0,yes,no,None,10
+www.theguardian.com,https://www.theguardian.com/uk,accept,SCMg,.smaato.net,third,,,no,21.0,yes,no,None,10
+www.theguardian.com,https://www.theguardian.com/uk,accept,icu,.adnxs.com,third,,,no,90.0,yes,yes,None,48
+www.theguardian.com,https://www.theguardian.com/uk,accept,ozone_uid,elb.the-ozone-project.com,third,,,no,90.0,yes,no,None,27
+www.theguardian.com,https://www.theguardian.com/uk,accept,TDCPM,.adsrvr.org,third,,,no,365.0,yes,no,None,276
+www.theguardian.com,https://www.theguardian.com/uk,accept,cto_bundle,.theguardian.com,first,Criteo,advertising,no,390.0,no,no,Lax,228
+www.theguardian.com,https://www.theguardian.com/uk,accept,uids,.the-ozone-project.com,third,,,no,90.0,yes,no,None,2275
+www.theguardian.com,https://www.theguardian.com/uk,accept,sp,.quantserve.com,third,Quantcast,advertising,no,90.0,yes,no,None,44
+www.theguardian.com,https://www.theguardian.com/uk,accept,eud,.rfihub.com,third,,,no,390.0,yes,no,None,124
+www.theguardian.com,https://www.theguardian.com/uk,accept,_ssuma,.sitescout.com,third,,,no,30.0,yes,no,None,52
+www.theguardian.com,https://www.theguardian.com/uk,accept,DotomiUser,.dotomi.com,third,,,no,395.0,yes,no,None,65
+www.theguardian.com,https://www.theguardian.com/uk,accept,receive-cookie-deprecation,.dotomi.com,third,,,no,393.0,yes,yes,None,1
+www.theguardian.com,https://www.theguardian.com/uk,accept,cto_bundle,.criteo.com,third,Criteo,advertising,no,390.0,yes,no,None,228
+www.theguardian.com,https://www.theguardian.com/uk,accept,anj,.adnxs.com,third,Xandr (AppNexus),advertising,no,90.0,yes,yes,None,145
+www.theguardian.com,https://www.theguardian.com/uk,accept,uids,.adnxs.com,third,,,no,90.0,yes,yes,None,140
+www.theguardian.com,https://www.theguardian.com/uk,accept,st_csd,.seedtag.com,third,,,no,360.0,yes,no,None,27
+www.theguardian.com,https://www.theguardian.com/uk,accept,__adroll,.d.adroll.com,third,,,no,395.0,yes,yes,None,45
+www.theguardian.com,https://www.theguardian.com/uk,accept,receive-cookie-deprecation,.d.adroll.com,third,,,no,395.0,yes,yes,None,1
+www.theguardian.com,https://www.theguardian.com/uk,accept,receive-cookie-deprecation,.adroll.com,third,,,no,395.0,yes,yes,None,1
+www.theguardian.com,https://www.theguardian.com/uk,accept,__adroll_shared,.adroll.com,third,,,no,395.0,yes,yes,None,45
+www.theguardian.com,https://www.theguardian.com/uk,accept,TapAd_TS,.tapad.com,third,,,no,60.0,yes,no,None,13
+www.theguardian.com,https://www.theguardian.com/uk,accept,TapAd_DID,.tapad.com,third,,,no,60.0,yes,no,None,36
+www.theguardian.com,https://www.theguardian.com/uk,accept,csuuid,.primis.tech,third,,,no,25.0,yes,no,None,13
+www.theguardian.com,https://www.theguardian.com/uk,accept,uids,s2s.t13.io,third,,,no,90.0,yes,no,None,144
+www.theguardian.com,https://www.theguardian.com/uk,accept,TapAd_3WAY_SYNCS,.tapad.com,third,,,no,60.0,yes,no,None,0
+www.theguardian.com,https://www.theguardian.com/uk,accept,IQPData,.intentiq.com,third,,,no,400.0,yes,no,None,39
+www.theguardian.com,https://www.theguardian.com/uk,accept,audit_p,.rubiconproject.com,third,,,no,365.0,yes,no,None,250
+www.theguardian.com,https://www.theguardian.com/uk,accept,audit,.rubiconproject.com,third,,,no,365.0,yes,no,None,250
+www.johnlewis.com,https://www.johnlewis.com,baseline,mt.v,.johnlewis.com,first,,,no,400.0,yes,no,Lax,25
+www.johnlewis.com,https://www.johnlewis.com,baseline,jl_uuid,.johnlewis.com,first,,,no,400.0,yes,no,Lax,36
+www.johnlewis.com,https://www.johnlewis.com,baseline,ib,.www.johnlewis.com,first,,,yes,,yes,no,None,32
+www.johnlewis.com,https://www.johnlewis.com,baseline,bm_sz,.johnlewis.com,first,,,no,0.2,yes,no,None,473
+www.johnlewis.com,https://www.johnlewis.com,baseline,ens_current_session_id,.johnlewis.com,first,,,yes,,yes,no,None,13
+www.johnlewis.com,https://www.johnlewis.com,baseline,ens_session_count,.johnlewis.com,first,,,yes,,yes,no,None,1
+www.johnlewis.com,https://www.johnlewis.com,baseline,ensAppData,.johnlewis.com,first,,,yes,,yes,no,None,42
+www.johnlewis.com,https://www.johnlewis.com,baseline,bm_sv,.johnlewis.com,first,,,no,0.1,yes,no,None,307
+www.johnlewis.com,https://www.johnlewis.com,baseline,ConstructorioID_client_id,www.johnlewis.com,first,,,no,365.0,no,no,Lax,36
+www.johnlewis.com,https://www.johnlewis.com,baseline,ak_bmsc,.johnlewis.com,first,,,no,0.1,yes,yes,None,576
+www.johnlewis.com,https://www.johnlewis.com,baseline,ravelinDeviceId,.johnlewis.com,first,,,no,365.0,yes,no,None,40
+www.johnlewis.com,https://www.johnlewis.com,baseline,ravelinSessionId,.johnlewis.com,first,,,yes,,yes,no,None,77
+www.johnlewis.com,https://www.johnlewis.com,baseline,ctorTestCells,.johnlewis.com,first,,,yes,,yes,no,None,583
+www.johnlewis.com,https://www.johnlewis.com,baseline,uuid,.johnlewis.com,first,,,no,400.0,yes,no,None,36
+www.johnlewis.com,https://www.johnlewis.com,baseline,_abck,.johnlewis.com,first,,,no,365.0,yes,no,None,813
+www.johnlewis.com,https://www.johnlewis.com,reject,mt.v,.johnlewis.com,first,,,no,400.0,yes,no,Lax,26
+www.johnlewis.com,https://www.johnlewis.com,reject,jl_uuid,.johnlewis.com,first,,,no,400.0,yes,no,Lax,36
+www.johnlewis.com,https://www.johnlewis.com,reject,ib,.www.johnlewis.com,first,,,yes,,yes,no,None,32
+www.johnlewis.com,https://www.johnlewis.com,reject,bm_sz,.johnlewis.com,first,,,no,0.2,yes,no,None,473
+www.johnlewis.com,https://www.johnlewis.com,reject,ens_current_session_id,.johnlewis.com,first,,,yes,,yes,no,None,13
+www.johnlewis.com,https://www.johnlewis.com,reject,ens_session_count,.johnlewis.com,first,,,yes,,yes,no,None,1
+www.johnlewis.com,https://www.johnlewis.com,reject,bm_sv,.johnlewis.com,first,,,no,0.1,yes,no,None,307
+www.johnlewis.com,https://www.johnlewis.com,reject,ensAppData,.johnlewis.com,first,,,yes,,yes,no,None,42
+www.johnlewis.com,https://www.johnlewis.com,reject,ak_bmsc,.johnlewis.com,first,,,no,0.1,yes,yes,None,576
+www.johnlewis.com,https://www.johnlewis.com,reject,ctorTestCells,.johnlewis.com,first,,,yes,,yes,no,None,583
+www.johnlewis.com,https://www.johnlewis.com,reject,ravelinDeviceId,.johnlewis.com,first,,,no,365.0,yes,no,None,40
+www.johnlewis.com,https://www.johnlewis.com,reject,ravelinSessionId,.johnlewis.com,first,,,yes,,yes,no,None,77
+www.johnlewis.com,https://www.johnlewis.com,reject,uuid,.johnlewis.com,first,,,no,400.0,yes,no,None,36
+www.johnlewis.com,https://www.johnlewis.com,reject,ConstructorioID_client_id,www.johnlewis.com,first,,,no,365.0,no,no,Lax,36
+www.johnlewis.com,https://www.johnlewis.com,reject,_abck,.johnlewis.com,first,,,no,365.0,yes,no,None,815
+www.johnlewis.com,https://www.johnlewis.com,accept,mt.v,.johnlewis.com,first,,,no,400.0,yes,no,Lax,26
+www.johnlewis.com,https://www.johnlewis.com,accept,jl_uuid,.johnlewis.com,first,,,no,400.0,yes,no,Lax,36
+www.johnlewis.com,https://www.johnlewis.com,accept,ib,.www.johnlewis.com,first,,,yes,,yes,no,None,32
+www.johnlewis.com,https://www.johnlewis.com,accept,bm_sz,.johnlewis.com,first,,,no,0.2,yes,no,None,473
+www.johnlewis.com,https://www.johnlewis.com,accept,ens_current_session_id,.johnlewis.com,first,,,yes,,yes,no,None,13
+www.johnlewis.com,https://www.johnlewis.com,accept,ens_session_count,.johnlewis.com,first,,,yes,,yes,no,None,1
+www.johnlewis.com,https://www.johnlewis.com,accept,ensAppData,.johnlewis.com,first,,,yes,,yes,no,None,42
+www.johnlewis.com,https://www.johnlewis.com,accept,ConstructorioID_client_id,www.johnlewis.com,first,,,no,365.0,no,no,Lax,36
+www.johnlewis.com,https://www.johnlewis.com,accept,bm_sv,.johnlewis.com,first,,,no,0.1,yes,no,None,307
+www.johnlewis.com,https://www.johnlewis.com,accept,ak_bmsc,.johnlewis.com,first,,,no,0.1,yes,yes,None,576
+www.johnlewis.com,https://www.johnlewis.com,accept,ravelinDeviceId,.johnlewis.com,first,,,no,365.0,yes,no,None,40
+www.johnlewis.com,https://www.johnlewis.com,accept,ravelinSessionId,.johnlewis.com,first,,,yes,,yes,no,None,77
+www.johnlewis.com,https://www.johnlewis.com,accept,ctorTestCells,.johnlewis.com,first,,,yes,,yes,no,None,583
+www.johnlewis.com,https://www.johnlewis.com,accept,uuid,.johnlewis.com,first,,,no,400.0,yes,no,None,36
+www.johnlewis.com,https://www.johnlewis.com,accept,_abck,.johnlewis.com,first,,,no,365.0,yes,no,None,813

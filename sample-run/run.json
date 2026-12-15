@@ -1,0 +1,28 @@
+{
+  "started_utc": "2026-12-15T05:27:31Z",
+  "locale": "en-GB",
+  "timezone": "Europe/London",
+  "proxy_used": false,
+  "headless": false,
+  "scenarios": [
+    "baseline",
+    "reject",
+    "accept"
+  ],
+  "sites": 10,
+  "sites_done": 10,
+  "interrupted": false,
+  "settings": {
+    "concurrency": 1,
+    "settle_s": 6.0,
+    "banner_wait_s": 15.0,
+    "scenario_timeout_s": 240.0,
+    "nav_timeout_s": 45.0
+  },
+  "browser_version": "160.0.8195.19",
+  "egress_country": "ES",
+  "finished_utc": "2026-12-15T05:40:35Z",
+  "sites_in_results": 10,
+  "scenarios_ok": 26,
+  "scenarios_inconclusive": 4
+}

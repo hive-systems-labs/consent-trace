@@ -1,0 +1,28 @@
+﻿<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Fixture: a dialog on top of the site's own bar</title></head>
+<body>
+<h1>Dialog over a bar</h1>
+<div id="bar" role="dialog" style="position:fixed;left:0;right:0;bottom:0;padding:20px;background:#333;color:#fff">
+  <p>Let us know you agree to cookies.</p>
+  <button id="bar-yes">Yes, I agree</button>
+  <a href="#settings">No, take me to settings</a>
+</div>
+<div id="modal" role="dialog" style="position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:10">
+  <div style="margin:200px auto;width:500px;background:#fff;padding:30px">
+    <p>We and our partners use cookies for personalised advertising.</p>
+    <button id="modal-yes">I agree</button>
+    <button id="modal-no">I do not agree</button>
+  </div>
+</div>
+<script>
+  const has = (name) => new RegExp(name + '=1').test(document.cookie);
+  const keep = (name) => { document.cookie = name + '=1; path=/; max-age=86400'; };
+  const bar = document.getElementById('bar'), modal = document.getElementById('modal');
+  if (has('modal_done')) modal.remove();
+  if (has('bar_done')) bar.remove();
+  for (const id of ['modal-yes', 'modal-no']) document.getElementById(id).onclick = () => { keep('modal_done'); modal.remove(); };
+  document.getElementById('bar-yes').onclick = () => { keep('bar_done'); bar.remove(); };
+</script>
+</body>
+</html>
