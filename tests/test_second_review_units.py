@@ -347,7 +347,7 @@ def test_before_any_choice_in_the_summary_table_looks_at_every_session():
 
 def test_email_addresses_and_two_columns_of_addresses(tmp_path):
     assert normalise_url("info@acme.co.uk") == ""
-    crm = _sites(tmp_path, b"Company,Email,Web\nAcme Ltd,info@acme.co.uk,acme-shop.co.uk\nBeta,beta@gmail.com,beta.co.uk\n")
+    crm = _sites(tmp_path, b"Company,Email,Web\nAcme Ltd,info@acme.co.uk,acme-shop.co.uk\nBeta,beta@example.org,beta.co.uk\n")
     assert read_sites(crm)[0] == ["https://acme-shop.co.uk", "https://beta.co.uk"]
     two = _sites(tmp_path, b"https://client.co.uk/,https://competitor.co.uk/\nhttps://client2.co.uk/,https://other.co.uk/\n")
     assert read_sites(two)[0] == ["https://client.co.uk", "https://client2.co.uk"]
